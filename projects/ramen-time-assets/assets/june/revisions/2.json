@@ -1,0 +1,227 @@
+{
+ "schemaVersion": 1,
+ "assetId": "june",
+ "name": "June (anime player)",
+ "category": "character",
+ "tags": [
+  "character",
+  "player",
+  "june",
+  "anime"
+ ],
+ "template": {
+  "id": "anime_june",
+  "version": 2,
+  "params": {
+   "height": 1,
+   "headSize": 1.15,
+   "build": 0.4,
+   "shoulderWidth": 1,
+   "legLength": 0.9,
+   "eyeSize": 1,
+   "smile": 0.7,
+   "blush": 1,
+   "hairSpikiness": 1,
+   "hairVolume": 1,
+   "bangs": 1,
+   "headbandTails": 1,
+   "apron": 1,
+   "spoon": 1,
+   "energy": 1,
+   "stride": 0.5,
+   "detail": 1
+  }
+ },
+ "overrides": {},
+ "parts": [],
+ "materials": {
+  "skin": {
+   "id": "skin",
+   "name": "Skin",
+   "color": [
+    0.99,
+    0.82,
+    0.7
+   ],
+   "roughness": 0.7,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "hair": {
+   "id": "hair",
+   "name": "Hair (blue-black)",
+   "color": [
+    0.12,
+    0.13,
+    0.24
+   ],
+   "roughness": 0.45,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "identity": {
+   "id": "identity",
+   "name": "June blue (identity)",
+   "color": [
+    0.2,
+    0.68,
+    0.95
+   ],
+   "roughness": 0.75,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "band": {
+   "id": "band",
+   "name": "Headband blue",
+   "color": [
+    0.1,
+    0.42,
+    0.85
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "apron": {
+   "id": "apron",
+   "name": "Apron (pale blue-white)",
+   "color": [
+    0.92,
+    0.94,
+    0.98
+   ],
+   "roughness": 0.85,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "emblem": {
+   "id": "emblem",
+   "name": "Apron emblem",
+   "color": [
+    1,
+    0.6,
+    0.18
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "pants": {
+   "id": "pants",
+   "name": "Pants",
+   "color": [
+    0.1,
+    0.13,
+    0.18
+   ],
+   "roughness": 0.9,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "shoes": {
+   "id": "shoes",
+   "name": "Sneakers",
+   "color": [
+    0.9,
+    0.28,
+    0.24
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "eyeWhite": {
+   "id": "eyeWhite",
+   "name": "Eye white",
+   "color": [
+    0.99,
+    0.99,
+    0.98
+   ],
+   "roughness": 0.4,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "iris": {
+   "id": "iris",
+   "name": "Iris (sky blue)",
+   "color": [
+    0.16,
+    0.55,
+    0.95
+   ],
+   "roughness": 0.3,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "pupil": {
+   "id": "pupil",
+   "name": "Pupil / lashes",
+   "color": [
+    0.06,
+    0.06,
+    0.12
+   ],
+   "roughness": 0.5,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "shine": {
+   "id": "shine",
+   "name": "Eye shine",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "roughness": 0.2,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "mouth": {
+   "id": "mouth",
+   "name": "Mouth",
+   "color": [
+    0.55,
+    0.12,
+    0.16
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "blush": {
+   "id": "blush",
+   "name": "Blush",
+   "color": [
+    1,
+    0.55,
+    0.6
+   ],
+   "roughness": 0.8,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "steel": {
+   "id": "steel",
+   "name": "Spoon steel",
+   "color": [
+    0.78,
+    0.8,
+    0.84
+   ],
+   "roughness": 0.3,
+   "metalness": 0.8,
+   "texture": "flat"
+  }
+ },
+ "provenance": {
+  "createdBy": "Ramen Forge",
+  "backend": "procedural-template:anime_june@1",
+  "license": "original (Ramen Forge template)",
+  "sources": []
+ },
+ "group": "players",
+ "notes": "Player 1. Keeps the in-game identity cues from gameplay/models.h: sky blue (.2,.68,.95), pale apron, blue headband, tasting spoon."
+}

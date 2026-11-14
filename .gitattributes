@@ -1,0 +1,2 @@
+# Preserve the published asset documents and immutable revisions byte-for-byte.
+projects/ramen-time-assets/** -text

@@ -1,0 +1,1304 @@
+{
+ "schemaVersion": 1,
+ "assetId": "golden_chicken_phase1",
+ "name": "Phase 1 - Gilded Champion",
+ "category": "boss",
+ "tags": [
+  "boss",
+  "golden_chicken",
+  "phase1"
+ ],
+ "template": {
+  "id": "golden_chicken",
+  "version": 4,
+  "params": {
+   "phase": 1,
+   "bodyWidth": 0.95,
+   "bodyHeight": 1.08,
+   "chestPuff": 0.8,
+   "headSize": 0.95,
+   "crestHeight": 1.3,
+   "beakLength": 1,
+   "wingSize": 1.1,
+   "wingLift": 0.2,
+   "tailHeight": 1.25,
+   "tailSpread": 1.05,
+   "legLength": 1,
+   "eyeSize": 1,
+   "fierceness": 0.45,
+   "halo": 1,
+   "haloSize": 1.15,
+   "detail": 1
+  }
+ },
+ "overrides": {},
+ "parts": [],
+ "materials": {
+  "gold": {
+   "id": "gold",
+   "name": "Golden plumage",
+   "color": [
+    0.93,
+    0.62,
+    0.12
+   ],
+   "roughness": 0.45,
+   "metalness": 0.4,
+   "texture": "flat"
+  },
+  "goldLight": {
+   "id": "goldLight",
+   "name": "Pale gold feathers",
+   "color": [
+    1,
+    0.84,
+    0.37
+   ],
+   "roughness": 0.55,
+   "metalness": 0.15,
+   "texture": "flat"
+  },
+  "goldDeep": {
+   "id": "goldDeep",
+   "name": "Deep amber feathers",
+   "color": [
+    0.58,
+    0.29,
+    0.06
+   ],
+   "roughness": 0.6,
+   "metalness": 0.2,
+   "texture": "flat"
+  },
+  "crest": {
+   "id": "crest",
+   "name": "Flame crest",
+   "color": [
+    0.6,
+    0.035,
+    0.075
+   ],
+   "roughness": 0.7,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "beak": {
+   "id": "beak",
+   "name": "Beak",
+   "color": [
+    1,
+    0.58,
+    0.12
+   ],
+   "roughness": 0.5,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "leg": {
+   "id": "leg",
+   "name": "Legs",
+   "color": [
+    0.95,
+    0.5,
+    0.1
+   ],
+   "roughness": 0.7,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "eyeWhite": {
+   "id": "eyeWhite",
+   "name": "Eye white",
+   "color": [
+    0.98,
+    0.97,
+    0.92
+   ],
+   "roughness": 0.4,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "iris": {
+   "id": "iris",
+   "name": "Iris",
+   "color": [
+    0.19,
+    0.065,
+    0.015
+   ],
+   "roughness": 0.3,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "shine": {
+   "id": "shine",
+   "name": "Eye shine",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "roughness": 0.2,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "brow": {
+   "id": "brow",
+   "name": "Brow feathers",
+   "color": [
+    0.42,
+    0.16,
+    0.04
+   ],
+   "roughness": 0.8,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "halo": {
+   "id": "halo",
+   "name": "Sun halo",
+   "color": [
+    1,
+    0.82,
+    0.32
+   ],
+   "roughness": 0.3,
+   "metalness": 0.1,
+   "texture": "flat",
+   "emissive": 0
+  },
+  "flame": {
+   "id": "flame",
+   "name": "Jet-black supernatural flame",
+   "color": [
+    0.002,
+    0.002,
+    0.003
+   ],
+   "roughness": 1,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "trim": {
+   "id": "trim",
+   "name": "Royal gold filigree",
+   "color": [
+    1,
+    0.76,
+    0.23
+   ],
+   "roughness": 0.3,
+   "metalness": 0.45,
+   "texture": "flat"
+  }
+ },
+ "provenance": {
+  "createdBy": "Ramen Forge",
+  "backend": "procedural-template:golden_chicken@2",
+  "license": "original (Ramen Forge template)",
+  "sources": []
+ },
+ "group": "golden_chicken",
+ "notes": "Poised solar monarch: upright bearing, open aureole, crown crest and layered crimson-and-gold mantle. Five editable clips: idle and four phase-specific attacks. Visible black flames are permanent model geometry and animate by deformation. Visual choreography only; no game integration, damage or projectile simulation.",
+ "animations": [
+  {
+   "id": "idle",
+   "name": "Regal vigil",
+   "duration": 2.4,
+   "loop": true,
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 1.2,
+     "pose": {
+      "root": [
+       0,
+       0.018,
+       0
+      ],
+      "lean": 0,
+      "headPitch": -3,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 4,
+       "wingR": 4,
+       "reach": 0,
+       "tail": -3,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 2.4,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    }
+   ],
+   "notes": "Measured breathing and a proud, steady gaze."
+  },
+  {
+   "id": "golden_cluck",
+   "name": "Royal decree (cluck)",
+   "duration": 1.15,
+   "loop": false,
+   "engineState": "golden_cluck",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.3,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": -5,
+      "headPitch": -16,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 12,
+       "wingR": 12,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0.15,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.48,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 8,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 24,
+       "wingR": 24,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 1,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.62,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": -6,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 18,
+       "wingR": 18,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0.35,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.76,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 6,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 23,
+       "wingR": 23,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0.85,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 1.15,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    }
+   ],
+   "notes": "Visual attack clip with wind-up, strike and recovery. Returns to the base pose. Game combat, projectiles and collision are not implemented by this asset."
+  },
+  {
+   "id": "golden_fire",
+   "name": "Solar breath",
+   "duration": 1.4,
+   "loop": false,
+   "engineState": "golden_fire",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.35,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": -8,
+      "headPitch": -22,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 25,
+       "wingR": 25,
+       "reach": 0,
+       "tail": 12,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.58,
+     "pose": {
+      "root": [
+       0,
+       0.02,
+       0.08
+      ],
+      "lean": 12,
+      "headPitch": 12,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 40,
+       "wingR": 40,
+       "reach": 0,
+       "tail": -8,
+       "jaw": 1,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.94,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 8,
+      "headPitch": 8,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 32,
+       "wingR": 32,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0.8,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 1.4,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    }
+   ],
+   "notes": "Visual attack clip with wind-up, strike and recovery. Returns to the base pose. Game combat, projectiles and collision are not implemented by this asset."
+  },
+  {
+   "id": "golden_electric",
+   "name": "Heavenly thunder",
+   "duration": 1.55,
+   "loop": false,
+   "engineState": "golden_electric",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.35,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": -10,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 42,
+       "wingR": 42,
+       "reach": 0,
+       "tail": 18,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.65,
+     "pose": {
+      "root": [
+       0,
+       0.06,
+       0
+      ],
+      "lean": -4,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 78,
+       "wingR": 78,
+       "reach": 0,
+       "tail": -12,
+       "jaw": 0.7,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.82,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 60,
+       "wingR": 60,
+       "reach": 0,
+       "tail": 8,
+       "jaw": 0.3,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.94,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 76,
+       "wingR": 76,
+       "reach": 0,
+       "tail": -10,
+       "jaw": 0.65,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 1.55,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    }
+   ],
+   "notes": "Visual attack clip with wind-up, strike and recovery. Returns to the base pose. Game combat, projectiles and collision are not implemented by this asset."
+  },
+  {
+   "id": "golden_dive",
+   "name": "Crowned dive",
+   "duration": 1.3,
+   "loop": false,
+   "engineState": "golden_dive",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.28,
+     "pose": {
+      "root": [
+       0,
+       0.17,
+       0
+      ],
+      "lean": -8,
+      "headPitch": -12,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 65,
+       "wingR": 65,
+       "reach": 0,
+       "tail": 20,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.55,
+     "pose": {
+      "root": [
+       0,
+       0.08,
+       0.18
+      ],
+      "lean": 25,
+      "headPitch": 25,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": -32,
+       "wingR": -32,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0.3,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.82,
+     "pose": {
+      "root": [
+       0,
+       0.02,
+       0.07
+      ],
+      "lean": 8,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 34,
+       "wingR": 34,
+       "reach": 0,
+       "tail": -15,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 1.3,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    }
+   ],
+   "notes": "Visual attack clip with wind-up, strike and recovery. Returns to the base pose. Game combat, projectiles and collision are not implemented by this asset."
+  }
+ ]
+}

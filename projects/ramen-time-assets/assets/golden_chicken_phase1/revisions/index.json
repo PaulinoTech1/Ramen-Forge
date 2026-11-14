@@ -1,0 +1,23 @@
+[
+ {
+  "rev": 1,
+  "hash": "154284787f20d411",
+  "at": "2026-11-14T05:53:49.419Z",
+  "label": "Created Phase 1 - Gilded Champion from shared template",
+  "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "0a805b787871190a",
+  "at": "2026-11-14T05:58:21.822Z",
+  "label": "Boss visual review: fitted armor and connected solar wing flames (template v3)",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "ad5c4ae9f5555fce",
+  "at": "2026-11-14T06:45:01.499Z",
+  "label": "Mythic redesign: Phase 1 - Gilded Champion; idle and four distinct attacks (v4)",
+  "source": "system"
+ }
+]

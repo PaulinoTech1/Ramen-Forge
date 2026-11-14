@@ -1,0 +1,23 @@
+[
+ {
+  "rev": 1,
+  "hash": "5eb6272cfad5bd46",
+  "at": "2026-11-14T05:53:49.423Z",
+  "label": "Created Phase 3 - Blazing Sovereign from shared template",
+  "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "24e576ee1e58b1ad",
+  "at": "2026-11-14T05:58:36.718Z",
+  "label": "Boss visual review: fitted armor and connected solar wing flames (template v3)",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "87181fecad5cf110",
+  "at": "2026-11-14T06:45:16.772Z",
+  "label": "Mythic redesign: Phase 3 - Deranged Poltriumph; idle and four distinct attacks (v4)",
+  "source": "system"
+ }
+]

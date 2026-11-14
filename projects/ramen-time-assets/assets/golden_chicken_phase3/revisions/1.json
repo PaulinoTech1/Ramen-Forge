@@ -1,0 +1,180 @@
+{
+ "schemaVersion": 1,
+ "assetId": "golden_chicken_phase3",
+ "name": "Phase 3 - Blazing Sovereign",
+ "category": "boss",
+ "tags": [
+  "boss",
+  "golden_chicken",
+  "phase3"
+ ],
+ "template": {
+  "id": "golden_chicken",
+  "version": 2,
+  "params": {
+   "phase": 3,
+   "bodyWidth": 0.9,
+   "bodyHeight": 1.14,
+   "chestPuff": 0.7,
+   "headSize": 1.06,
+   "crestHeight": 1.75,
+   "beakLength": 1,
+   "wingSize": 1.6,
+   "wingLift": 1,
+   "tailHeight": 1.65,
+   "tailSpread": 1.2,
+   "legLength": 1,
+   "eyeSize": 1.25,
+   "fierceness": 1,
+   "halo": 1,
+   "haloSize": 1.5,
+   "detail": 1
+  }
+ },
+ "overrides": {},
+ "parts": [],
+ "materials": {
+  "gold": {
+   "id": "gold",
+   "name": "Golden plumage",
+   "color": [
+    1,
+    0.63,
+    0.08
+   ],
+   "roughness": 0.45,
+   "metalness": 0.25,
+   "texture": "flat"
+  },
+  "goldLight": {
+   "id": "goldLight",
+   "name": "Pale gold feathers",
+   "color": [
+    1,
+    0.9,
+    0.48
+   ],
+   "roughness": 0.55,
+   "metalness": 0.15,
+   "texture": "flat"
+  },
+  "goldDeep": {
+   "id": "goldDeep",
+   "name": "Deep amber feathers",
+   "color": [
+    0.92,
+    0.23,
+    0.025
+   ],
+   "roughness": 0.6,
+   "metalness": 0.2,
+   "texture": "flat"
+  },
+  "crest": {
+   "id": "crest",
+   "name": "Flame crest",
+   "color": [
+    1,
+    0.32,
+    0.035
+   ],
+   "roughness": 0.7,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "beak": {
+   "id": "beak",
+   "name": "Beak",
+   "color": [
+    1,
+    0.58,
+    0.12
+   ],
+   "roughness": 0.5,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "leg": {
+   "id": "leg",
+   "name": "Legs",
+   "color": [
+    0.95,
+    0.5,
+    0.1
+   ],
+   "roughness": 0.7,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "eyeWhite": {
+   "id": "eyeWhite",
+   "name": "Eye white",
+   "color": [
+    0.98,
+    0.97,
+    0.92
+   ],
+   "roughness": 0.4,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "iris": {
+   "id": "iris",
+   "name": "Iris",
+   "color": [
+    0.62,
+    0.07,
+    0.02
+   ],
+   "roughness": 0.3,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "shine": {
+   "id": "shine",
+   "name": "Eye shine",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "roughness": 0.2,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "brow": {
+   "id": "brow",
+   "name": "Brow feathers",
+   "color": [
+    0.42,
+    0.16,
+    0.04
+   ],
+   "roughness": 0.8,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "halo": {
+   "id": "halo",
+   "name": "Sun halo",
+   "color": [
+    1,
+    0.84,
+    0.3
+   ],
+   "roughness": 0.3,
+   "metalness": 0.1,
+   "texture": "flat",
+   "emissive": 0
+  }
+ },
+ "provenance": {
+  "createdBy": "Ramen Forge",
+  "backend": "procedural-template:golden_chicken@2",
+  "license": "original (Ramen Forge template)",
+  "sources": []
+ },
+ "group": "golden_chicken",
+ "variantOf": "golden_chicken_phase1",
+ "notes": "Tall solar crown, expanded flame wings and sweeping tail; same gold face, hooked beak and talons. Owner-approved gilded / armored / blazing art direction. Static phase model; no boss attack animation, effects simulation or game integration. Flames are solid geometry, not emissive."
+}

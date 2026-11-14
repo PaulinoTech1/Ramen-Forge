@@ -1,0 +1,65 @@
+[
+ {
+  "rev": 1,
+  "hash": "bc083470b69d3f85",
+  "at": "2026-11-14T04:03:20.423Z",
+  "label": "created from anime_june template",
+  "source": "user"
+ },
+ {
+  "rev": 2,
+  "hash": "c3565970ba5d8d64",
+  "at": "2026-11-14T04:14:53.904Z",
+  "label": "template anime_june v2: continuous body (pelvis, rooted sleeves, cuffs, back hair)",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "77ffd455d93f8c1b",
+  "at": "2026-11-14T04:23:59.593Z",
+  "label": "converted to Anime player template (June preset), same asset: template anime_june -> anime_player (June preset; same parts, ids and overrides); added materials: prop",
+  "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "eef5c548cf8a8e81",
+  "at": "2026-11-14T04:35:52.803Z",
+  "label": "animation: idle, walk, dodge, throw charge, throw egg",
+  "source": "user"
+ },
+ {
+  "rev": 5,
+  "hash": "0b8c6a1d6f82ded1",
+  "at": "2026-11-14T04:37:06.321Z",
+  "label": "AI: recolour Left sneaker, Right sneaker gold",
+  "source": "ai"
+ },
+ {
+  "rev": 6,
+  "hash": "d85ea960053708fa",
+  "at": "2026-11-14T04:43:43.560Z",
+  "label": "animation retimed to game timing: walk 0.5 s cycle, dodge peak inside the 0.18 s burst",
+  "source": "user"
+ },
+ {
+  "rev": 7,
+  "hash": "ddc40c0e5ffc2879",
+  "at": "2026-11-14T04:46:31.642Z",
+  "label": "AI: raise detail to 1.25",
+  "source": "ai"
+ },
+ {
+  "rev": 8,
+  "hash": "e09562ee7227dddc",
+  "at": "2026-11-14T04:48:46.343Z",
+  "label": "AI: raise detail to 1.4",
+  "source": "ai"
+ },
+ {
+  "rev": 9,
+  "hash": "61bc9a99ebb3392b",
+  "at": "2026-11-14T04:57:11.768Z",
+  "label": "June polish: hair dome with full top coverage, rounder legs into a smoother pelvis, new jog walk and dash dodge",
+  "source": "user"
+ }
+]

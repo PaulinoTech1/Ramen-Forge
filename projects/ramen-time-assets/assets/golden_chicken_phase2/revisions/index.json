@@ -1,0 +1,30 @@
+[
+ {
+  "rev": 1,
+  "hash": "7d72b561f646d32c",
+  "at": "2026-11-14T05:53:49.421Z",
+  "label": "Created Phase 2 - Armored Bruiser from shared template",
+  "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "bd7ab58ece0ba90b",
+  "at": "2026-11-14T05:58:30.038Z",
+  "label": "Boss visual review: fitted armor and connected solar wing flames (template v3)",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "08413f566d2da520",
+  "at": "2026-11-14T06:45:09.724Z",
+  "label": "Mythic redesign: Phase 2 - Blackflame Phoenix; idle and four distinct attacks (v4)",
+  "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "9cef6757b03f3da0",
+  "at": "2026-11-14T14:09:32.084Z",
+  "label": "Phase 2 correction: yellow plumage, dark accents, stronger continuous black flames",
+  "source": "system"
+ }
+]

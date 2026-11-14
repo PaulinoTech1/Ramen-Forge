@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-electron/
+engine-ref/
+.forge-build/
+out/
+*.log
+projects/*/exports/
+projects/*/audit.log.jsonl
+projects/**/asset.json.tmp
+.env
+.env.*
