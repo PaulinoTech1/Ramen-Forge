@@ -1,0 +1,37 @@
+[
+ {
+  "rev": 1,
+  "hash": "4083b1128c7127ca",
+  "at": "2026-12-05T17:11:01.102Z",
+  "label": "Batch uplift: created Ramen Bowl (hero prop) (v2)",
+  "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "d00dfa0ab07aaee7",
+  "at": "2026-12-05T19:42:15.513Z",
+  "label": "Batch uplift: upgraded ramen_bowl v2 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "9619df0a90699406",
+  "at": "2026-12-05T20:18:46.116Z",
+  "label": "Batch uplift: upgraded ramen_bowl v3 -> v4",
+  "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "9d76080a9436260d",
+  "at": "2026-12-05T20:49:47.950Z",
+  "label": "Batch uplift: upgraded ramen_bowl v4 -> v5",
+  "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "a4c52d0a97f826ec",
+  "at": "2026-12-05T21:02:52.329Z",
+  "label": "Batch uplift: upgraded ramen_bowl v5 -> v6",
+  "source": "system"
+ }
+]

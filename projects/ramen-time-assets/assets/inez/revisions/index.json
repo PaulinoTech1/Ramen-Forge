@@ -5,5 +5,68 @@
   "at": "2026-11-14T05:53:49.414Z",
   "label": "Created Inez from shared template",
   "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "26febca1bbb3c581",
+  "at": "2026-12-05T17:11:01.076Z",
+  "label": "Batch uplift: upgraded anime_player v2 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "44204a26bc1e5942",
+  "at": "2026-12-05T17:14:12.086Z",
+  "label": "Matched v3 jacket collar material to Inez identity palette",
+  "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "8be2597a857c4541",
+  "at": "2026-12-05T17:41:44.965Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "2079cbd7099813f8",
+  "at": "2026-12-05T19:42:15.494Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v4",
+  "source": "system"
+ },
+ {
+  "rev": 6,
+  "hash": "27baf4d70d4dde47",
+  "at": "2026-12-05T19:59:56.120Z",
+  "label": "Batch uplift: upgraded anime_player v4 -> v5",
+  "source": "system"
+ },
+ {
+  "rev": 7,
+  "hash": "0e687dd6ff265812",
+  "at": "2026-12-05T20:18:46.096Z",
+  "label": "Batch uplift: upgraded anime_player v5 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 8,
+  "hash": "15c4a6d702f2ea19",
+  "at": "2026-12-05T20:26:11.035Z",
+  "label": "Batch uplift: upgraded anime_player v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 9,
+  "hash": "b7c9dfd6ce16b6f4",
+  "at": "2026-12-05T20:49:47.930Z",
+  "label": "Batch uplift: upgraded anime_player v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 10,
+  "hash": "bf0b08d6d1cc8143",
+  "at": "2026-12-05T21:02:52.309Z",
+  "label": "Batch uplift: upgraded anime_player v8 -> v9",
+  "source": "system"
  }
 ]

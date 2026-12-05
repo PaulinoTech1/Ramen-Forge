@@ -5,8 +5,8 @@ import type { CompileResult } from './compile';
 import { packLit } from './compile';
 import { ENGINE } from './engineContract';
 
-export const CPP_SOURCE_WARN_BYTES = 1_500_000;
-export const CPP_SOURCE_MAX_BYTES = 8_000_000;
+export const CPP_SOURCE_WARN_BYTES = 6_000_000;
+export const CPP_SOURCE_MAX_BYTES = 24_000_000;
 
 /** Shortest decimal that round-trips the float32 value exactly. */
 export function cppFloat(x: number): string {

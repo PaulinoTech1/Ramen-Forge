@@ -5,5 +5,68 @@
   "at": "2026-11-14T05:53:49.416Z",
   "label": "Created Reed from shared template",
   "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "81b65f7afe9d4573",
+  "at": "2026-12-05T17:11:01.092Z",
+  "label": "Batch uplift: upgraded anime_player v2 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "f9bf89d04b7480be",
+  "at": "2026-12-05T17:14:12.090Z",
+  "label": "Matched v3 jacket collar material to Reed identity palette",
+  "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "2b6953b155fee6b3",
+  "at": "2026-12-05T17:41:44.987Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "1df522f0c99cbb12",
+  "at": "2026-12-05T19:42:15.517Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v4",
+  "source": "system"
+ },
+ {
+  "rev": 6,
+  "hash": "25514bf0cd694d19",
+  "at": "2026-12-05T19:59:56.143Z",
+  "label": "Batch uplift: upgraded anime_player v4 -> v5",
+  "source": "system"
+ },
+ {
+  "rev": 7,
+  "hash": "300670f0d40e76f8",
+  "at": "2026-12-05T20:18:46.120Z",
+  "label": "Batch uplift: upgraded anime_player v5 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 8,
+  "hash": "374799f0d7c44147",
+  "at": "2026-12-05T20:26:11.057Z",
+  "label": "Batch uplift: upgraded anime_player v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 9,
+  "hash": "b54536f08e1b5e0e",
+  "at": "2026-12-05T20:49:47.954Z",
+  "label": "Batch uplift: upgraded anime_player v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 10,
+  "hash": "c0075ff094cb1915",
+  "at": "2026-12-05T21:02:52.333Z",
+  "label": "Batch uplift: upgraded anime_player v8 -> v9",
+  "source": "system"
  }
 ]

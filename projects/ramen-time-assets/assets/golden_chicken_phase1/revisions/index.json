@@ -19,5 +19,68 @@
   "at": "2026-11-14T06:45:01.499Z",
   "label": "Mythic redesign: Phase 1 - Gilded Champion; idle and four distinct attacks (v4)",
   "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "bf6d98e9ffc71bb4",
+  "at": "2026-12-05T17:11:01.059Z",
+  "label": "Batch uplift: upgraded golden_chicken v4 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "a2646af94f90da17",
+  "at": "2026-12-05T17:41:44.952Z",
+  "label": "Batch uplift: upgraded golden_chicken v6 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 6,
+  "hash": "064c121fdbbdeae8",
+  "at": "2026-12-05T19:42:15.481Z",
+  "label": "Batch uplift: upgraded golden_chicken v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 7,
+  "hash": "964d011f9c7a8d05",
+  "at": "2026-12-05T19:59:56.108Z",
+  "label": "Batch uplift: upgraded golden_chicken v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 8,
+  "hash": "8b89d81f95c91efe",
+  "at": "2026-12-05T20:18:46.084Z",
+  "label": "Batch uplift: upgraded golden_chicken v8 -> v9",
+  "source": "system"
+ },
+ {
+  "rev": 9,
+  "hash": "8ba77bee961ab476",
+  "at": "2026-12-05T20:26:11.023Z",
+  "label": "Batch uplift: upgraded golden_chicken v9 -> v10",
+  "source": "system"
+ },
+ {
+  "rev": 10,
+  "hash": "9303a4ee99e7467d",
+  "at": "2026-12-05T20:49:47.918Z",
+  "label": "Batch uplift: upgraded golden_chicken v10 -> v11",
+  "source": "system"
+ },
+ {
+  "rev": 11,
+  "hash": "9a52c9ee9da9475c",
+  "at": "2026-12-05T21:02:52.297Z",
+  "label": "Batch uplift: upgraded golden_chicken v11 -> v12",
+  "source": "system"
+ },
+ {
+  "rev": 12,
+  "hash": "9e71f7170a5d4996",
+  "at": "2026-12-05T21:06:57.145Z",
+  "label": "Polished Phase 1 metallic gold sheen (zero extra vertices)",
+  "source": "system"
  }
 ]

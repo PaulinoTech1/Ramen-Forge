@@ -61,5 +61,61 @@
   "at": "2026-11-14T04:57:11.768Z",
   "label": "June polish: hair dome with full top coverage, rounder legs into a smoother pelvis, new jog walk and dash dodge",
   "source": "user"
+ },
+ {
+  "rev": 10,
+  "hash": "e590e499642e149a",
+  "at": "2026-12-05T17:11:01.079Z",
+  "label": "Batch uplift: upgraded anime_player v2 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 11,
+  "hash": "4421443bb77c553d",
+  "at": "2026-12-05T17:41:44.968Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 12,
+  "hash": "6dad01316c9c3246",
+  "at": "2026-12-05T19:42:15.498Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v4",
+  "source": "system"
+ },
+ {
+  "rev": 13,
+  "hash": "78702a31734da04d",
+  "at": "2026-12-05T19:59:56.124Z",
+  "label": "Batch uplift: upgraded anime_player v4 -> v5",
+  "source": "system"
+ },
+ {
+  "rev": 14,
+  "hash": "7fbe4f31770dee2c",
+  "at": "2026-12-05T20:18:46.100Z",
+  "label": "Batch uplift: upgraded anime_player v5 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 15,
+  "hash": "86ff78317ac3b87b",
+  "at": "2026-12-05T20:26:11.038Z",
+  "label": "Batch uplift: upgraded anime_player v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 16,
+  "hash": "4d0c5d315ab4509a",
+  "at": "2026-12-05T20:49:47.934Z",
+  "label": "Batch uplift: upgraded anime_player v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 17,
+  "hash": "546886315e80e2a1",
+  "at": "2026-12-05T21:02:52.313Z",
+  "label": "Batch uplift: upgraded anime_player v8 -> v9",
+  "source": "system"
  }
 ]

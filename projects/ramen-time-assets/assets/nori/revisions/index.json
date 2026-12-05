@@ -5,5 +5,68 @@
   "at": "2026-11-14T05:53:49.405Z",
   "label": "Created Nori from shared template",
   "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "e6fa97ac3a98270f",
+  "at": "2026-12-05T17:11:01.087Z",
+  "label": "Batch uplift: upgraded anime_player v2 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "6467be032996512d",
+  "at": "2026-12-05T17:14:12.075Z",
+  "label": "Matched v3 jacket collar material to Nori identity palette",
+  "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "1bc035a00c2e3702",
+  "at": "2026-12-05T17:41:44.980Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "479b594ea64a27a7",
+  "at": "2026-12-05T19:42:15.509Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v4",
+  "source": "system"
+ },
+ {
+  "rev": 6,
+  "hash": "405a304ea2945d58",
+  "at": "2026-12-05T19:59:56.135Z",
+  "label": "Batch uplift: upgraded anime_player v4 -> v5",
+  "source": "system"
+ },
+ {
+  "rev": 7,
+  "hash": "35a50b4e9bef3379",
+  "at": "2026-12-05T20:18:46.111Z",
+  "label": "Batch uplift: upgraded anime_player v5 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 8,
+  "hash": "2e48e24e9822a172",
+  "at": "2026-12-05T20:26:11.050Z",
+  "label": "Batch uplift: upgraded anime_player v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 9,
+  "hash": "deeb6d4e6ac8caa3",
+  "at": "2026-12-05T20:49:47.945Z",
+  "label": "Batch uplift: upgraded anime_player v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 10,
+  "hash": "d7aa444e67130054",
+  "at": "2026-12-05T21:02:52.324Z",
+  "label": "Batch uplift: upgraded anime_player v8 -> v9",
+  "source": "system"
  }
 ]

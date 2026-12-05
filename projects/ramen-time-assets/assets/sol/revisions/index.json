@@ -5,5 +5,68 @@
   "at": "2026-11-14T05:53:49.392Z",
   "label": "Created Sol from shared template",
   "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "103adcf649830ffc",
+  "at": "2026-12-05T17:11:01.095Z",
+  "label": "Batch uplift: upgraded anime_player v2 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "b8e87cf57b26fc4b",
+  "at": "2026-12-05T17:14:12.059Z",
+  "label": "Matched v3 jacket collar material to Sol identity palette",
+  "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "b8fa5952a2577b26",
+  "at": "2026-12-05T17:41:44.991Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "d143297b1f68c3f3",
+  "at": "2026-12-05T19:42:15.520Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v4",
+  "source": "system"
+ },
+ {
+  "rev": 6,
+  "hash": "c69c007b18cfd0a4",
+  "at": "2026-12-05T19:59:56.147Z",
+  "label": "Batch uplift: upgraded anime_player v4 -> v5",
+  "source": "system"
+ },
+ {
+  "rev": 7,
+  "hash": "bf4cdb7b150dcfc5",
+  "at": "2026-12-05T20:18:46.123Z",
+  "label": "Batch uplift: upgraded anime_player v5 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 8,
+  "hash": "b7f0b27b11413dbe",
+  "at": "2026-12-05T20:26:11.061Z",
+  "label": "Batch uplift: upgraded anime_player v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 9,
+  "hash": "39f3157b5aea20f7",
+  "at": "2026-12-05T20:49:47.957Z",
+  "label": "Batch uplift: upgraded anime_player v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 10,
+  "hash": "2f4bec7b54512da8",
+  "at": "2026-12-05T21:02:52.336Z",
+  "label": "Batch uplift: upgraded anime_player v8 -> v9",
+  "source": "system"
  }
 ]

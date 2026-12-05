@@ -10,7 +10,7 @@
  ],
  "template": {
   "id": "golden_chicken",
-  "version": 5,
+  "version": 12,
   "params": {
    "phase": 2,
    "bodyWidth": 1.08,
@@ -66,9 +66,9 @@
     0.16,
     0.055
    ],
-   "roughness": 0.6,
+   "roughness": 0.78,
    "metalness": 0.2,
-   "texture": "flat"
+   "texture": "stone"
   },
   "crest": {
    "id": "crest",
@@ -187,9 +187,9 @@
     0.76,
     0.23
    ],
-   "roughness": 0.3,
-   "metalness": 0.45,
-   "texture": "flat"
+   "roughness": 0.22,
+   "metalness": 0.65,
+   "texture": "metal"
   }
  },
  "provenance": {
@@ -281,6 +281,10 @@
        0.03
       ],
       "egg": 1,
+      "headYaw": -8,
+      "twist": -4,
+      "squash": 0.035,
+      "ribbonLag": 0.3,
       "boss": {
        "wingL": 8,
        "wingR": 4,
@@ -323,6 +327,8 @@
        0.03
       ],
       "egg": 1,
+      "squash": -0.03,
+      "ribbonLag": -0.1,
       "boss": {
        "wingL": 3,
        "wingR": 7,
@@ -365,6 +371,10 @@
        0.03
       ],
       "egg": 1,
+      "headYaw": 9,
+      "twist": 4,
+      "squash": 0.04,
+      "ribbonLag": 0.45,
       "boss": {
        "wingL": 7,
        "wingR": 3,
@@ -419,929 +429,7 @@
      }
     }
    ],
-   "notes": "The visible flame meshes continuously curl and swell; no particle system is required."
-  },
-  {
-   "id": "phoenix_teleport",
-   "name": "Ashen folding / reappearance",
-   "duration": 1.3,
-   "loop": false,
-   "engineState": "phoenix_teleport",
-   "keys": [
-    {
-     "t": 0,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 0,
-       "wingR": 0,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0
-      }
-     }
-    },
-    {
-     "t": 0.3,
-     "pose": {
-      "root": [
-       0,
-       -0.06,
-       0
-      ],
-      "lean": 15,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": -38,
-       "wingR": -38,
-       "reach": 0.8,
-       "tail": 0,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0.1
-      }
-     }
-    },
-    {
-     "t": 0.58,
-     "pose": {
-      "root": [
-       0,
-       0.15,
-       0
-      ],
-      "lean": -10,
-      "headPitch": -12,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 80,
-       "wingR": 80,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0.6,
-       "headRoll": 0,
-       "flame": 1
-      }
-     }
-    },
-    {
-     "t": 0.85,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 40,
-       "wingR": 30,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0.7
-      }
-     }
-    },
-    {
-     "t": 1.3,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 0,
-       "wingR": 0,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0
-      }
-     }
-    }
-   ],
-   "notes": "Visual attack clip with wind-up, strike and recovery. Returns to the base pose. Game combat, projectiles and collision are not implemented by this asset."
-  },
-  {
-   "id": "phoenix_scream",
-   "name": "Blackflame scream",
-   "duration": 1.5,
-   "loop": false,
-   "engineState": "phoenix_scream",
-   "keys": [
-    {
-     "t": 0,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 0,
-       "wingR": 0,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0
-      }
-     }
-    },
-    {
-     "t": 0.3,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": -6,
-      "headPitch": -18,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 25,
-       "wingR": 25,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0.4
-      }
-     }
-    },
-    {
-     "t": 0.55,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": -22,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 72,
-       "wingR": 64,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 1,
-       "headRoll": -5,
-       "flame": 1
-      }
-     }
-    },
-    {
-     "t": 0.72,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": -16,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 62,
-       "wingR": 74,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0.9,
-       "headRoll": 5,
-       "flame": 0.55
-      }
-     }
-    },
-    {
-     "t": 0.9,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": -20,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 74,
-       "wingR": 62,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 1,
-       "headRoll": -4,
-       "flame": 1
-      }
-     }
-    },
-    {
-     "t": 1.5,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 0,
-       "wingR": 0,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0
-      }
-     }
-    }
-   ],
-   "notes": "Visual attack clip with wind-up, strike and recovery. Returns to the base pose. Game combat, projectiles and collision are not implemented by this asset."
-  },
-  {
-   "id": "phoenix_burnt_egg",
-   "name": "Cinder brood cast",
-   "duration": 1.45,
-   "loop": false,
-   "engineState": "phoenix_burnt_egg",
-   "keys": [
-    {
-     "t": 0,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 0,
-       "wingR": 0,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0
-      }
-     }
-    },
-    {
-     "t": 0.32,
-     "pose": {
-      "root": [
-       0,
-       -0.04,
-       0
-      ],
-      "lean": 15,
-      "headPitch": 12,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": -15,
-       "wingR": -15,
-       "reach": 0,
-       "tail": 40,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0.4
-      }
-     }
-    },
-    {
-     "t": 0.64,
-     "pose": {
-      "root": [
-       0,
-       0.1,
-       -0.08
-      ],
-      "lean": -12,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 55,
-       "wingR": 55,
-       "reach": 0,
-       "tail": -25,
-       "jaw": 0.5,
-       "headRoll": 0,
-       "flame": 1
-      }
-     }
-    },
-    {
-     "t": 0.9,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 25,
-       "wingR": 25,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0.65
-      }
-     }
-    },
-    {
-     "t": 1.45,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 0,
-       "wingR": 0,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0
-      }
-     }
-    }
-   ],
-   "notes": "Visual attack clip with wind-up, strike and recovery. Returns to the base pose. Game combat, projectiles and collision are not implemented by this asset."
-  },
-  {
-   "id": "black_flame_burst",
-   "name": "Eternal blackfire eruption",
-   "duration": 1.6,
-   "loop": false,
-   "engineState": "black_flame_burst",
-   "keys": [
-    {
-     "t": 0,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 0,
-       "wingR": 0,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0
-      }
-     }
-    },
-    {
-     "t": 0.4,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 14,
-      "headPitch": 16,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": -20,
-       "wingR": -20,
-       "reach": 0.5,
-       "tail": 0,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0.05
-      }
-     }
-    },
-    {
-     "t": 0.7,
-     "pose": {
-      "root": [
-       0,
-       0.12,
-       0
-      ],
-      "lean": -8,
-      "headPitch": -10,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 85,
-       "wingR": 85,
-       "reach": 0,
-       "tail": -20,
-       "jaw": 1,
-       "headRoll": 0,
-       "flame": 1
-      }
-     }
-    },
-    {
-     "t": 1.05,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 65,
-       "wingR": 70,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0.7,
-       "headRoll": 0,
-       "flame": 0.75
-      }
-     }
-    },
-    {
-     "t": 1.6,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 0,
-       "wingR": 0,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0
-      }
-     }
-    }
-   ],
-   "notes": "Visual attack clip with wind-up, strike and recovery. Returns to the base pose. Game combat, projectiles and collision are not implemented by this asset."
+   "notes": "Visible jet-black flames curl and swell while the phoenix breathes and stalks."
   },
   {
    "id": "black_flame_loop",
@@ -1645,6 +733,1158 @@
     }
    ],
    "notes": "Continuous fire-only preview: hooked black flame meshes curl, twist and stretch independently while the yellow body remains still."
+  },
+  {
+   "id": "phoenix_teleport",
+   "name": "Ashen folding / reappearance",
+   "duration": 1.35,
+   "loop": false,
+   "engineState": "phoenix_teleport",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.28,
+     "pose": {
+      "root": [
+       0,
+       -0.08,
+       0
+      ],
+      "lean": 18,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "twist": -22,
+      "squash": -0.22,
+      "ribbonLag": -0.5,
+      "boss": {
+       "wingL": -44,
+       "wingR": -44,
+       "reach": 0.85,
+       "tail": 22,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0.08
+      }
+     },
+     "ease": "anticipation"
+    },
+    {
+     "t": 0.54,
+     "pose": {
+      "root": [
+       0,
+       0.18,
+       0
+      ],
+      "lean": -12,
+      "headPitch": -16,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "twist": 18,
+      "squash": 0.24,
+      "ribbonLag": 1,
+      "boss": {
+       "wingL": 86,
+       "wingR": 86,
+       "reach": 0,
+       "tail": -20,
+       "jaw": 0.75,
+       "headRoll": 0,
+       "flame": 1
+      }
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 0.84,
+     "pose": {
+      "root": [
+       0,
+       -0.02,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "twist": 6,
+      "squash": -0.1,
+      "ribbonLag": 0.4,
+      "boss": {
+       "wingL": 44,
+       "wingR": 34,
+       "reach": 0,
+       "tail": -6,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0.75
+      }
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 1.08,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0.04,
+      "ribbonLag": -0.15,
+      "boss": {
+       "wingL": -6,
+       "wingR": -6,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0.3
+      }
+     },
+     "ease": "overshoot"
+    },
+    {
+     "t": 1.35,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     },
+     "ease": "smooth"
+    }
+   ],
+   "notes": "Spyro-tier visual attack clip with squash anticipation, snappy strike, secondary overlap and elastic recovery. Returns cleanly to rest pose."
+  },
+  {
+   "id": "phoenix_scream",
+   "name": "Blackflame scream",
+   "duration": 1.5,
+   "loop": false,
+   "engineState": "phoenix_scream",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.26,
+     "pose": {
+      "root": [
+       0,
+       -0.05,
+       0
+      ],
+      "lean": 10,
+      "headPitch": 12,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": -0.16,
+      "ribbonLag": -0.4,
+      "boss": {
+       "wingL": 20,
+       "wingR": 20,
+       "reach": 0,
+       "tail": 16,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0.35
+      }
+     },
+     "ease": "anticipation"
+    },
+    {
+     "t": 0.5,
+     "pose": {
+      "root": [
+       0,
+       0.06,
+       0
+      ],
+      "lean": -10,
+      "headPitch": -24,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "twist": -10,
+      "squash": 0.18,
+      "ribbonLag": 1,
+      "boss": {
+       "wingL": 78,
+       "wingR": 68,
+       "reach": 0,
+       "tail": -16,
+       "jaw": 1,
+       "headRoll": -8,
+       "flame": 1
+      }
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 0.7,
+     "pose": {
+      "root": [
+       0,
+       0.04,
+       0
+      ],
+      "lean": -8,
+      "headPitch": -18,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "twist": 12,
+      "squash": 0.12,
+      "ribbonLag": 0.8,
+      "boss": {
+       "wingL": 64,
+       "wingR": 80,
+       "reach": 0,
+       "tail": -10,
+       "jaw": 0.95,
+       "headRoll": 8,
+       "flame": 0.6
+      }
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 0.92,
+     "pose": {
+      "root": [
+       0,
+       0.06,
+       0
+      ],
+      "lean": -10,
+      "headPitch": -22,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "twist": -8,
+      "squash": 0.18,
+      "ribbonLag": 1,
+      "boss": {
+       "wingL": 80,
+       "wingR": 66,
+       "reach": 0,
+       "tail": -18,
+       "jaw": 1,
+       "headRoll": -6,
+       "flame": 1
+      }
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 1.22,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": -0.08,
+      "ribbonLag": -0.2,
+      "boss": {
+       "wingL": -5,
+       "wingR": -5,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0.3
+      }
+     },
+     "ease": "overshoot"
+    },
+    {
+     "t": 1.5,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     },
+     "ease": "smooth"
+    }
+   ],
+   "notes": "Spyro-tier visual attack clip with squash anticipation, snappy strike, secondary overlap and elastic recovery. Returns cleanly to rest pose."
+  },
+  {
+   "id": "phoenix_burnt_egg",
+   "name": "Cinder brood cast",
+   "duration": 1.45,
+   "loop": false,
+   "engineState": "phoenix_burnt_egg",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.3,
+     "pose": {
+      "root": [
+       0,
+       -0.06,
+       0
+      ],
+      "lean": 18,
+      "headPitch": 14,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": -0.2,
+      "ribbonLag": -0.5,
+      "boss": {
+       "wingL": -22,
+       "wingR": -22,
+       "reach": 0,
+       "tail": 44,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0.35
+      }
+     },
+     "ease": "anticipation"
+    },
+    {
+     "t": 0.58,
+     "pose": {
+      "root": [
+       0,
+       0.12,
+       -0.08
+      ],
+      "lean": -14,
+      "headPitch": -10,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0.2,
+      "ribbonLag": 0.95,
+      "boss": {
+       "wingL": 62,
+       "wingR": 62,
+       "reach": 0,
+       "tail": -30,
+       "jaw": 0.65,
+       "headRoll": 0,
+       "flame": 1
+      }
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 0.9,
+     "pose": {
+      "root": [
+       0,
+       -0.02,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": -0.08,
+      "ribbonLag": 0.35,
+      "boss": {
+       "wingL": 28,
+       "wingR": 28,
+       "reach": 0,
+       "tail": -8,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0.65
+      }
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 1.18,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0.04,
+      "ribbonLag": -0.1,
+      "boss": {
+       "wingL": -4,
+       "wingR": -4,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0.25
+      }
+     },
+     "ease": "overshoot"
+    },
+    {
+     "t": 1.45,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     },
+     "ease": "smooth"
+    }
+   ],
+   "notes": "Spyro-tier visual attack clip with squash anticipation, snappy strike, secondary overlap and elastic recovery. Returns cleanly to rest pose."
+  },
+  {
+   "id": "black_flame_burst",
+   "name": "Eternal blackfire eruption",
+   "duration": 1.6,
+   "loop": false,
+   "engineState": "black_flame_burst",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 0.36,
+     "pose": {
+      "root": [
+       0,
+       -0.08,
+       0
+      ],
+      "lean": 16,
+      "headPitch": 18,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": -0.24,
+      "ribbonLag": -0.6,
+      "boss": {
+       "wingL": -28,
+       "wingR": -28,
+       "reach": 0.6,
+       "tail": 24,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0.05
+      }
+     },
+     "ease": "anticipation"
+    },
+    {
+     "t": 0.64,
+     "pose": {
+      "root": [
+       0,
+       0.16,
+       0
+      ],
+      "lean": -12,
+      "headPitch": -14,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0.25,
+      "ribbonLag": 1,
+      "boss": {
+       "wingL": 88,
+       "wingR": 88,
+       "reach": 0,
+       "tail": -24,
+       "jaw": 1,
+       "headRoll": 0,
+       "flame": 1
+      }
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 1.02,
+     "pose": {
+      "root": [
+       0,
+       0.06,
+       0
+      ],
+      "lean": -4,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0.1,
+      "twist": 8,
+      "ribbonLag": 0.75,
+      "boss": {
+       "wingL": 68,
+       "wingR": 74,
+       "reach": 0,
+       "tail": -14,
+       "jaw": 0.75,
+       "headRoll": 0,
+       "flame": 0.8
+      }
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 1.32,
+     "pose": {
+      "root": [
+       0,
+       -0.03,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": -0.1,
+      "ribbonLag": -0.2,
+      "boss": {
+       "wingL": -8,
+       "wingR": -8,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0.3
+      }
+     },
+     "ease": "overshoot"
+    },
+    {
+     "t": 1.6,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "boss": {
+       "wingL": 0,
+       "wingR": 0,
+       "reach": 0,
+       "tail": 0,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     },
+     "ease": "smooth"
+    }
+   ],
+   "notes": "Spyro-tier visual attack clip with squash anticipation, snappy strike, secondary overlap and elastic recovery. Returns cleanly to rest pose."
   }
  ]
 }

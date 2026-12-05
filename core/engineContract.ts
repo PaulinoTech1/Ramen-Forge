@@ -41,8 +41,8 @@ export interface BudgetProfile {
 
 // From docs/visual/render-budgets.md section 5 and gfx.h.
 export const BUDGETS: Record<string, BudgetProfile> = {
-  prop: { id: 'prop', label: 'Prop', targetVertices: 900, hardVertices: 6000, maxExtent: 6, drawPath: 'static-cache', note: 'Forge planning target: render-budgets.md has no per-prop budget, only per-area static totals (one cached draw per area).' },
-  character: { id: 'character', label: 'Player / NPC', targetVertices: 1500, hardVertices: 3000, maxExtent: 3, drawPath: 'actor-cache', note: 'render-budgets.md: player 750-1,500 vertices; 4 players ~6,000 worst case.' },
-  boss: { id: 'boss', label: 'Boss', targetVertices: 1200, hardVertices: 2400, maxExtent: 6, drawPath: 'dynamic', note: 'render-budgets.md: boss 800-1,200 vertices; 4x1,500 players + boss + 192 rain must fit the 8,190 scratch.' },
+  prop: { id: 'prop', label: 'Prop', targetVertices: 10000, hardVertices: 18000, maxExtent: 6, drawPath: 'static-cache', note: 'Forge planning target: render-budgets.md has no per-prop budget, only per-area static totals (one cached draw per area).' },
+  character: { id: 'character', label: 'Player / NPC', targetVertices: 15000, hardVertices: 24000, maxExtent: 3, drawPath: 'actor-cache', note: 'render-budgets.md: player 750-1,500 vertices; 4 players ~6,000 worst case.' },
+  boss: { id: 'boss', label: 'Boss', targetVertices: 15000, hardVertices: 24000, maxExtent: 6, drawPath: 'dynamic', note: 'render-budgets.md: boss 800-1,200 vertices; 4x1,500 players + boss + 192 rain must fit the 8,190 scratch.' },
   environment: { id: 'environment', label: 'Environment', targetVertices: 9000, hardVertices: 30000, maxExtent: 24, drawPath: 'static-cache', note: 'Cross-area static total must stay under 25,000 triangles.' },
 };

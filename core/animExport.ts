@@ -9,14 +9,14 @@ import { ENGINE } from './engineContract';
 import { Fnv64 } from './hash';
 import { cppFloat, pascal, CPP_SOURCE_MAX_BYTES, CPP_SOURCE_WARN_BYTES } from './cpp';
 
-export const ANIM_FPS = 15;
+export const ANIM_FPS = 20;
 const f = Math.fround;
 
 export interface BakedClip { id: string; name: string; duration: number; loop: boolean; first: number; frames: number; engineState?: string }
 export interface BakedPart { name: string; color: [number, number, number]; roughness: number; metalness: number; textureSlot: number; idx: number[] }
 export interface BakedAnim {
   clips: BakedClip[]; parts: BakedPart[]; unique: number; frames: number;
-  uv: Float32Array; pos: Int16Array; nrm: Int8Array; center: [number, number, number]; scale: [number, number, number];
+  uv: Float32Array; shade: Uint8Array; pos: Int16Array; nrm: Int8Array; center: [number, number, number]; scale: [number, number, number];
   engineVerticesPerFrame: number; bounds: { min: number[]; max: number[] };
 }
 
@@ -54,22 +54,23 @@ export function bakeAnimation(doc: AssetDoc, clips: ClipDoc[], settings: Compile
   meta.forEach((m, pi) => {
     const n = frames[0].verts[pi].length / F;
     for (let c = 0; c < n; c++) {
-      let key = `${frames[0].verts[pi][c * F + 7]},${frames[0].verts[pi][c * F + 8]}|`;
+      const qsh = Math.max(0, Math.min(255, Math.round(frames[0].verts[pi][c * F + 6] * 255)));
+      let key = `${frames[0].verts[pi][c * F + 7]},${frames[0].verts[pi][c * F + 8]},${qsh}|`;
       for (const fr of frames) { const v = fr.verts[pi]; const o = c * F; key += `${qp(v[o], 0)},${qp(v[o + 1], 1)},${qp(v[o + 2], 2)},${qn(v[o + 3])},${qn(v[o + 4])},${qn(v[o + 5])};`; }
       let u = map.get(key); if (u === undefined) { u = uniq.length; map.set(key, u); uniq.push({ part: pi, corner: c }); }
       m.idx.push(u);
     }
   });
   const U = uniq.length, NF = frames.length;
-  const uv = new Float32Array(U * 2), pos = new Int16Array(NF * U * 3), nrm = new Int8Array(NF * U * 3);
-  uniq.forEach((q, u) => { const v0 = frames[0].verts[q.part]; uv[u * 2] = v0[q.corner * F + 7]; uv[u * 2 + 1] = v0[q.corner * F + 8]; });
+  const uv = new Float32Array(U * 2), shade = new Uint8Array(U), pos = new Int16Array(NF * U * 3), nrm = new Int8Array(NF * U * 3);
+  uniq.forEach((q, u) => { const v0 = frames[0].verts[q.part]; uv[u * 2] = v0[q.corner * F + 7]; uv[u * 2 + 1] = v0[q.corner * F + 8]; shade[u] = Math.max(0, Math.min(255, Math.round(v0[q.corner * F + 6] * 255))); });
   frames.forEach((fr, fi) => uniq.forEach((q, u) => {
     const v = fr.verts[q.part], o = q.corner * F, d = (fi * U + u) * 3;
     pos[d] = qp(v[o], 0); pos[d + 1] = qp(v[o + 1], 1); pos[d + 2] = qp(v[o + 2], 2);
     nrm[d] = qn(v[o + 3]); nrm[d + 1] = qn(v[o + 4]); nrm[d + 2] = qn(v[o + 5]);
   }));
   let first = 0; const bclips: BakedClip[] = clips.map(c => { const n = frameTimes(c, fps).length; const b = { id: c.id, name: c.name, duration: c.duration, loop: c.loop, first, frames: n, engineState: c.engineState }; first += n; return b; });
-  return { clips: bclips, parts: meta, unique: U, frames: NF, uv, pos, nrm, center, scale, engineVerticesPerFrame: shape!.reduce((a, b) => a + b, 0) / F, bounds: { min, max } };
+  return { clips: bclips, parts: meta, unique: U, frames: NF, uv, shade, pos, nrm, center, scale, engineVerticesPerFrame: shape!.reduce((a, b) => a + b, 0) / F, bounds: { min, max } };
 }
 
 /** Decode one baked frame exactly like the generated C++ (float32 step by step). */
@@ -88,7 +89,7 @@ export function decodeFrame(b: BakedAnim, clip: number, seconds: number): { part
       let len = f(Math.sqrt(f(f(f(n[0] * n[0]) + f(n[1] * n[1])) + f(n[2] * n[2]))));
       if (!(len > 1e-6)) { n[0] = 0; n[1] = 1; n[2] = 0; len = 1; }
       out[o + 3] = f(n[0] / len); out[o + 4] = f(n[1] / len); out[o + 5] = f(n[2] / len);
-      out[o + 6] = 1; out[o + 7] = b.uv[u * 2]; out[o + 8] = b.uv[u * 2 + 1];
+      out[o + 6] = f(b.shade[u] / 255); out[o + 7] = b.uv[u * 2]; out[o + 8] = b.uv[u * 2 + 1];
     });
     return { vertices: out, color: p.color, roughness: p.roughness, metalness: p.metalness, textureSlot: p.textureSlot };
   }) };
@@ -98,7 +99,7 @@ export function decodedLitHash(b: BakedAnim, clip: number, seconds: number): str
   const h = new Fnv64();
   for (const p of decodeFrame(b, clip, seconds).parts) {
     const n = p.vertices.length / 9; const lit = new Float32Array(n * 15);
-    for (let i = 0; i < n; i++) { for (let k = 0; k < 6; k++) lit[i * 15 + k] = p.vertices[i * 9 + k]; lit[i * 15 + 6] = p.color[0]; lit[i * 15 + 7] = p.color[1]; lit[i * 15 + 8] = p.color[2]; lit[i * 15 + 9] = 1; lit[i * 15 + 10] = p.vertices[i * 9 + 7]; lit[i * 15 + 11] = p.vertices[i * 9 + 8]; lit[i * 15 + 12] = p.textureSlot; lit[i * 15 + 13] = p.roughness; lit[i * 15 + 14] = p.metalness; }
+    for (let i = 0; i < n; i++) { for (let k = 0; k < 6; k++) lit[i * 15 + k] = p.vertices[i * 9 + k]; lit[i * 15 + 6] = p.color[0]; lit[i * 15 + 7] = p.color[1]; lit[i * 15 + 8] = p.color[2]; lit[i * 15 + 9] = p.vertices[i * 9 + 6]; lit[i * 15 + 10] = p.vertices[i * 9 + 7]; lit[i * 15 + 11] = p.vertices[i * 9 + 8]; lit[i * 15 + 12] = p.textureSlot; lit[i * 15 + 13] = p.roughness; lit[i * 15 + 14] = p.metalness; }
     h.floats(lit);
   }
   return h.hex();
@@ -122,6 +123,7 @@ export function generateAnimCpp(assetId: string, b: BakedAnim, meta: { revision:
     `inline constexpr float kCenter[3]={${b.center.map(cppFloat).join(',')}};`, `inline constexpr float kScale[3]={${b.scale.map(cppFloat).join(',')}};`,
     `inline constexpr ForgeClip kClips[]={`, ...b.clips.map(c => ` {"${c.id}","${c.name.replace(/"/g, "'")}",${cppFloat(c.duration)},${c.loop},${c.first},${c.frames}}, // ${c.engineState ?? ''}`), `};`,
     `inline constexpr float kUV[]={`, ...Array.from({ length: Math.ceil(b.uv.length / 24) }, (_, i) => ' ' + Array.from(b.uv.subarray(i * 24, i * 24 + 24)).map(cppFloat).join(',') + ','), `};`,
+    `inline constexpr unsigned char kShade[]={`, ints(b.shade, 36), `};`,
     `inline constexpr short kPos[]={`, ints(b.pos), `};`,
     `inline constexpr signed char kNrm[]={`, ints(b.nrm), `};`,
   ];
@@ -137,7 +139,7 @@ export function generateAnimCpp(assetId: string, b: BakedAnim, meta: { revision:
     `  for(int k=0;k<3;k++) { const float q=static_cast<float>(pa[k])*one+static_cast<float>(pb[k])*w; const float s=q*kScale[k]; p[k]=s+kCenter[k]; const float a=static_cast<float>(na[k])*one; const float b=static_cast<float>(nb[k])*w; nr[k]=a+b; }`,
     `  const float x2=nr[0]*nr[0]; const float y2=nr[1]*nr[1]; const float z2=nr[2]*nr[2]; const float sum=x2+y2+z2; float len=std::sqrt(sum);`,
     `  if(!(len>1e-6f)) { nr[0]=0.f; nr[1]=1.f; nr[2]=0.f; len=1.f; }`,
-    `  m.vertices.push_back(MeshVertex{p[0],p[1],p[2],nr[0]/len,nr[1]/len,nr[2]/len,1.f,kUV[u*2],kUV[u*2+1]});`,
+    `  m.vertices.push_back(MeshVertex{p[0],p[1],p[2],nr[0]/len,nr[1]/len,nr[2]/len,static_cast<float>(kShade[u])/255.f,kUV[u*2],kUV[u*2+1]});`,
     ` }`, ` return m;`, `}`,
     `} // namespace ${ns}`,
     `inline constexpr int k${N}ClipCount=${b.clips.length};`,

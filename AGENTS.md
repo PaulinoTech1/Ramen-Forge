@@ -169,3 +169,17 @@ project snapshot in projects/ramen-time-assets includes all 16 working documents
 and their existing revisions; original project files were not changed. Open that
 folder through Open project. Generated exports, engine-ref, runtime settings and
 credentials are excluded. Snapshot synchronization is explicit; see projects/README.md.
+
+## AI-Agent-Native Workflow (structured JSON CLI + headless visual QA)
+Ramen Forge now exposes a zero-friction, JSON-first CLI (`cli/agent.ts`) and pure-TypeScript headless 3D turnaround renderer (`node/headlessRender.ts`, no Electron/GPU/Python needed):
+```
+npm run agent -- catalog                                              # inspect all templates, params, materials, presets & budgets
+npm run agent -- list                                                 # audit all 43 assets in projects/ramen-time-assets
+npm run agent -- inspect <assetId|template>                           # full part vertex breakdown, params, materials & issues
+npm run agent -- create <id> --template anime_npc --preset <p> --clips
+npm run agent -- edit <id> --ops '[...]' --label "reason"             # atomic preflight-validated in-place revision
+npm run agent -- render <assetId> --out review.png --size 320         # instant 4-angle headless 3D visual QA turnaround
+npm run agent -- validate --all                                       # full static + animated pose verification
+npm run agent -- uplift --ensure-bowl --include-npcs                  # unattended batch uplift across the entire project
+```
+External agent frameworks (Gemini / OpenAI / MCP) can import `AGENT_TOOL_SCHEMAS` from `core/aiPrompt.ts`.

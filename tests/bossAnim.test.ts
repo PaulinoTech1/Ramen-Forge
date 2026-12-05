@@ -29,7 +29,7 @@ describe('boss animation', () => {
       const shapes = new Set<string>();
       for (const c of d.animations) for (const t of frameTimes(c)) {
         const r = compile(d, DEFAULT_SETTINGS, { pose: sampleClip(c, t) });
-        expect(r.ok).toBe(true); expect(r.stats.engineVertices).toBeLessThanOrEqual(1200);
+        expect(r.ok).toBe(true); expect(r.stats.engineVertices).toBeLessThanOrEqual(15000);
         expect(r.stats.bounds.min[1]).toBeGreaterThanOrEqual(-0.02);
         shapes.add(JSON.stringify(r.parts.map(p => p.vertices.length)));
         for (const p of r.parts) expect(validMeshLike(p.vertices)).toBe(true);

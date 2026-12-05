@@ -1,0 +1,1319 @@
+{
+ "schemaVersion": 1,
+ "assetId": "sol",
+ "name": "Sol",
+ "category": "character",
+ "tags": [
+  "character",
+  "player",
+  "sol",
+  "anime"
+ ],
+ "template": {
+  "id": "anime_player",
+  "version": 3,
+  "params": {
+   "height": 1,
+   "headSize": 1.15,
+   "build": 0.3,
+   "shoulderWidth": 1,
+   "legLength": 0.9,
+   "eyeSize": 1,
+   "smile": 0.4,
+   "blush": 1,
+   "hairStyle": 0,
+   "hairSpikiness": 0.7,
+   "hairVolume": 1,
+   "bangs": 1,
+   "headwear": 3,
+   "headbandTails": 1,
+   "apron": 1,
+   "heldItem": 2,
+   "energy": 1,
+   "stride": 0.5,
+   "detail": 1
+  }
+ },
+ "overrides": {},
+ "parts": [],
+ "materials": {
+  "skin": {
+   "id": "skin",
+   "name": "Skin",
+   "color": [
+    0.99,
+    0.82,
+    0.7
+   ],
+   "roughness": 0.7,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "hair": {
+   "id": "hair",
+   "name": "Hair (Sol)",
+   "color": [
+    0.08,
+    0.08,
+    0.1
+   ],
+   "roughness": 0.45,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "identity": {
+   "id": "identity",
+   "name": "Sol identity colour",
+   "color": [
+    0.3,
+    0.82,
+    0.5
+   ],
+   "roughness": 0.75,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "band": {
+   "id": "band",
+   "name": "Headwear",
+   "color": [
+    0.21,
+    0.574,
+    0.35
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "apron": {
+   "id": "apron",
+   "name": "Apron (secondary colour)",
+   "color": [
+    0.8,
+    1,
+    0.85
+   ],
+   "roughness": 0.85,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "emblem": {
+   "id": "emblem",
+   "name": "Apron emblem",
+   "color": [
+    1,
+    0.6,
+    0.18
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "pants": {
+   "id": "pants",
+   "name": "Pants",
+   "color": [
+    0.1,
+    0.13,
+    0.18
+   ],
+   "roughness": 0.9,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "shoes": {
+   "id": "shoes",
+   "name": "Sneakers",
+   "color": [
+    0.9,
+    0.28,
+    0.24
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "eyeWhite": {
+   "id": "eyeWhite",
+   "name": "Eye white",
+   "color": [
+    0.99,
+    0.99,
+    0.98
+   ],
+   "roughness": 0.4,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "iris": {
+   "id": "iris",
+   "name": "Iris",
+   "color": [
+    0.2,
+    0.6,
+    0.35
+   ],
+   "roughness": 0.3,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "pupil": {
+   "id": "pupil",
+   "name": "Pupil / lashes",
+   "color": [
+    0.06,
+    0.06,
+    0.12
+   ],
+   "roughness": 0.5,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "shine": {
+   "id": "shine",
+   "name": "Eye shine",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "roughness": 0.2,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "mouth": {
+   "id": "mouth",
+   "name": "Mouth",
+   "color": [
+    0.55,
+    0.12,
+    0.16
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "blush": {
+   "id": "blush",
+   "name": "Blush",
+   "color": [
+    1,
+    0.55,
+    0.6
+   ],
+   "roughness": 0.8,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "steel": {
+   "id": "steel",
+   "name": "Utensil steel",
+   "color": [
+    0.78,
+    0.8,
+    0.84
+   ],
+   "roughness": 0.3,
+   "metalness": 0.8,
+   "texture": "flat"
+  },
+  "prop": {
+   "id": "prop",
+   "name": "Held prop",
+   "color": [
+    0.825,
+    0.955,
+    0.875
+   ],
+   "roughness": 0.8,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "egg": {
+   "id": "egg",
+   "name": "Egg",
+   "color": [
+    0.98,
+    0.91,
+    0.74
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "collar": {
+   "id": "collar",
+   "name": "Jacket collar / trim",
+   "color": [
+    0.204,
+    0.558,
+    0.34
+   ],
+   "roughness": 0.68,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "sole": {
+   "id": "sole",
+   "name": "Sneaker sole",
+   "color": [
+    0.96,
+    0.96,
+    0.94
+   ],
+   "roughness": 0.78,
+   "metalness": 0,
+   "texture": "flat"
+  }
+ },
+ "provenance": {
+  "createdBy": "Ramen Forge",
+  "backend": "procedural-template:anime_player@2",
+  "license": "original (Ramen Forge template)",
+  "sources": []
+ },
+ "group": "players",
+ "animations": [
+  {
+   "id": "idle",
+   "name": "Idle (breathing)",
+   "duration": 2,
+   "loop": true,
+   "engineState": "standing",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 1,
+     "pose": {
+      "root": [
+       0,
+       0.008,
+       0
+      ],
+      "lean": 0,
+      "headPitch": -1.5,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.045,
+       -0.3,
+       0.035
+      ],
+      "handR": [
+       0.045,
+       -0.3,
+       0.035
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 2,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk",
+   "name": "Walk (jog)",
+   "duration": 0.4,
+   "loop": true,
+   "engineState": "moving (vx/vz != 0), walk speed 4 units/s",
+   "notes": "Feet cover about 1.8 units/s; for the game's 4 units/s the call site can play this clip faster (time x speed/1.8) to keep feet planted.",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       -0.012,
+       0
+      ],
+      "lean": 8,
+      "headPitch": -3,
+      "footL": [
+       0,
+       0,
+       0.155
+      ],
+      "footR": [
+       0,
+       0.03,
+       -0.17
+      ],
+      "handL": [
+       -0.06,
+       -0.25,
+       -0.13
+      ],
+      "handR": [
+       0.06,
+       -0.2,
+       0.15
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.05,
+     "pose": {
+      "root": [
+       0,
+       -0.035,
+       0
+      ],
+      "lean": 9,
+      "headPitch": -2,
+      "footL": [
+       0,
+       0,
+       0.1
+      ],
+      "footR": [
+       0,
+       0.07,
+       -0.1
+      ],
+      "handL": [
+       -0.055,
+       -0.25,
+       -0.08
+      ],
+      "handR": [
+       0.055,
+       -0.21,
+       0.1
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.1,
+     "pose": {
+      "root": [
+       0,
+       0.02,
+       0
+      ],
+      "lean": 8,
+      "headPitch": -1,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0.13,
+       0.04
+      ],
+      "handL": [
+       -0.05,
+       -0.24,
+       0.02
+      ],
+      "handR": [
+       0.05,
+       -0.24,
+       0.02
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.15000000000000002,
+     "pose": {
+      "root": [
+       0,
+       0.03,
+       0
+      ],
+      "lean": 9,
+      "headPitch": -2,
+      "footL": [
+       0,
+       0.015,
+       -0.11
+      ],
+      "footR": [
+       0,
+       0.08,
+       0.14
+      ],
+      "handL": [
+       -0.055,
+       -0.21,
+       0.11
+      ],
+      "handR": [
+       0.055,
+       -0.25,
+       -0.09
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.2,
+     "pose": {
+      "root": [
+       0,
+       -0.012,
+       0
+      ],
+      "lean": 8,
+      "headPitch": -3,
+      "footL": [
+       0,
+       0.03,
+       -0.17
+      ],
+      "footR": [
+       0,
+       0,
+       0.155
+      ],
+      "handL": [
+       -0.06,
+       -0.2,
+       0.15
+      ],
+      "handR": [
+       0.06,
+       -0.25,
+       -0.13
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.25,
+     "pose": {
+      "root": [
+       0,
+       -0.035,
+       0
+      ],
+      "lean": 9,
+      "headPitch": -2,
+      "footL": [
+       0,
+       0.07,
+       -0.1
+      ],
+      "footR": [
+       0,
+       0,
+       0.1
+      ],
+      "handL": [
+       -0.055,
+       -0.21,
+       0.1
+      ],
+      "handR": [
+       0.055,
+       -0.25,
+       -0.08
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.30000000000000004,
+     "pose": {
+      "root": [
+       0,
+       0.02,
+       0
+      ],
+      "lean": 8,
+      "headPitch": -1,
+      "footL": [
+       0,
+       0.13,
+       0.04
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.05,
+       -0.24,
+       0.02
+      ],
+      "handR": [
+       0.05,
+       -0.24,
+       0.02
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.35000000000000003,
+     "pose": {
+      "root": [
+       0,
+       0.03,
+       0
+      ],
+      "lean": 9,
+      "headPitch": -2,
+      "footL": [
+       0,
+       0.08,
+       0.14
+      ],
+      "footR": [
+       0,
+       0.015,
+       -0.11
+      ],
+      "handL": [
+       -0.055,
+       -0.25,
+       -0.09
+      ],
+      "handR": [
+       0.055,
+       -0.21,
+       0.11
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.4,
+     "pose": {
+      "root": [
+       0,
+       -0.012,
+       0
+      ],
+      "lean": 8,
+      "headPitch": -3,
+      "footL": [
+       0,
+       0,
+       0.155
+      ],
+      "footR": [
+       0,
+       0.03,
+       -0.17
+      ],
+      "handL": [
+       -0.06,
+       -0.25,
+       -0.13
+      ],
+      "handR": [
+       0.06,
+       -0.2,
+       0.15
+      ],
+      "egg": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "dodge",
+   "name": "Dodge",
+   "duration": 0.42,
+   "loop": false,
+   "engineState": "dodgeTime > 0 (0.18 s burst at 10 units/s), then recovery",
+   "notes": "Visual only: the body offset returns to zero; the game moves the player.",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.04,
+     "pose": {
+      "root": [
+       0,
+       -0.07,
+       0
+      ],
+      "lean": 12,
+      "headPitch": -6,
+      "footL": [
+       -0.02,
+       0,
+       0.02
+      ],
+      "footR": [
+       0.02,
+       0,
+       0
+      ],
+      "handL": [
+       -0.08,
+       -0.22,
+       0.1
+      ],
+      "handR": [
+       0.08,
+       -0.22,
+       0.1
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.09,
+     "pose": {
+      "root": [
+       0,
+       -0.1,
+       0.08
+      ],
+      "lean": 24,
+      "headPitch": -16,
+      "footL": [
+       -0.03,
+       0.03,
+       0.17
+      ],
+      "footR": [
+       0.03,
+       0.09,
+       -0.2
+      ],
+      "handL": [
+       -0.14,
+       -0.18,
+       -0.2
+      ],
+      "handR": [
+       0.14,
+       -0.18,
+       -0.2
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.17,
+     "pose": {
+      "root": [
+       0,
+       -0.12,
+       0.06
+      ],
+      "lean": 20,
+      "headPitch": -12,
+      "footL": [
+       -0.04,
+       0,
+       0.16
+      ],
+      "footR": [
+       0.04,
+       0.02,
+       -0.19
+      ],
+      "handL": [
+       -0.24,
+       -0.12,
+       -0.08
+      ],
+      "handR": [
+       0.24,
+       -0.12,
+       -0.08
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.27,
+     "pose": {
+      "root": [
+       0,
+       -0.04,
+       0.02
+      ],
+      "lean": 6,
+      "headPitch": -4,
+      "footL": [
+       -0.02,
+       0,
+       0.06
+      ],
+      "footR": [
+       0.02,
+       0.04,
+       -0.04
+      ],
+      "handL": [
+       -0.08,
+       -0.27,
+       0.05
+      ],
+      "handR": [
+       0.08,
+       -0.27,
+       0.05
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.34,
+     "pose": {
+      "root": [
+       0,
+       0.012,
+       0
+      ],
+      "lean": -3,
+      "headPitch": 1,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.42,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "throw_charge",
+   "name": "Throw charge (hold)",
+   "duration": 0.5,
+   "loop": true,
+   "engineState": "charging",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       -0.02,
+       0
+      ],
+      "lean": -8,
+      "headPitch": -4,
+      "footL": [
+       0,
+       0,
+       0.12
+      ],
+      "footR": [
+       0,
+       0,
+       -0.08
+      ],
+      "handL": [
+       -0.1,
+       -0.06,
+       0.22
+      ],
+      "handR": [
+       0.06,
+       0.12,
+       -0.17
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.25,
+     "pose": {
+      "root": [
+       0,
+       -0.025,
+       0
+      ],
+      "lean": -8,
+      "headPitch": -4,
+      "footL": [
+       0,
+       0,
+       0.12
+      ],
+      "footR": [
+       0,
+       0,
+       -0.08
+      ],
+      "handL": [
+       -0.1,
+       -0.06,
+       0.22
+      ],
+      "handR": [
+       0.06,
+       0.14,
+       -0.18
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.5,
+     "pose": {
+      "root": [
+       0,
+       -0.02,
+       0
+      ],
+      "lean": -8,
+      "headPitch": -4,
+      "footL": [
+       0,
+       0,
+       0.12
+      ],
+      "footR": [
+       0,
+       0,
+       -0.08
+      ],
+      "handL": [
+       -0.1,
+       -0.06,
+       0.22
+      ],
+      "handR": [
+       0.06,
+       0.12,
+       -0.17
+      ],
+      "egg": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "throw",
+   "name": "Throw egg",
+   "duration": 0.66,
+   "loop": false,
+   "engineState": "throw released",
+   "notes": "The egg leaves the hand at 0.42 s; the flying egg is the game's projectile.",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.12,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.08,
+       -0.15,
+       0.05
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.3,
+     "pose": {
+      "root": [
+       0,
+       -0.02,
+       0
+      ],
+      "lean": -8,
+      "headPitch": -4,
+      "footL": [
+       0,
+       0,
+       0.12
+      ],
+      "footR": [
+       0,
+       0,
+       -0.08
+      ],
+      "handL": [
+       -0.1,
+       -0.06,
+       0.22
+      ],
+      "handR": [
+       0.06,
+       0.12,
+       -0.17
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.4,
+     "pose": {
+      "root": [
+       0,
+       -0.03,
+       0.02
+      ],
+      "lean": 12,
+      "headPitch": -6,
+      "footL": [
+       0,
+       0,
+       0.12
+      ],
+      "footR": [
+       0,
+       0.02,
+       -0.08
+      ],
+      "handL": [
+       -0.12,
+       -0.18,
+       0.05
+      ],
+      "handR": [
+       0.03,
+       0.1,
+       0.3
+      ],
+      "egg": 1
+     },
+     "ease": "linear"
+    },
+    {
+     "t": 0.43,
+     "pose": {
+      "root": [
+       0,
+       -0.03,
+       0.02
+      ],
+      "lean": 14,
+      "headPitch": -6,
+      "footL": [
+       0,
+       0,
+       0.12
+      ],
+      "footR": [
+       0,
+       0.03,
+       -0.06
+      ],
+      "handL": [
+       -0.12,
+       -0.2,
+       0.03
+      ],
+      "handR": [
+       0.01,
+       0.04,
+       0.31
+      ],
+      "egg": 0.05
+     },
+     "ease": "linear"
+    },
+    {
+     "t": 0.54,
+     "pose": {
+      "root": [
+       0,
+       -0.03,
+       0.02
+      ],
+      "lean": 15,
+      "headPitch": -4,
+      "footL": [
+       0,
+       0,
+       0.12
+      ],
+      "footR": [
+       0,
+       0.03,
+       -0.04
+      ],
+      "handL": [
+       -0.12,
+       -0.25,
+       -0.05
+      ],
+      "handR": [
+       -0.1,
+       -0.12,
+       0.24
+      ],
+      "egg": 0.05
+     }
+    },
+    {
+     "t": 0.62,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 0.05
+     }
+    },
+    {
+     "t": 0.66,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1
+     }
+    }
+   ]
+  }
+ ],
+ "notes": "Player 4: the night owl, last bowl before 2:13 AM. Identity and secondary palette follow the reference player roster. Five editable clips; walk foot sliding remains an authoring limitation."
+}

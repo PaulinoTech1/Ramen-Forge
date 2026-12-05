@@ -5,5 +5,68 @@
   "at": "2026-11-14T05:53:49.395Z",
   "label": "Created Noor from shared template",
   "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "72d500a58f8aeed0",
+  "at": "2026-12-05T17:11:01.084Z",
+  "label": "Batch uplift: upgraded anime_player v2 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "0019f2f4f0a0c26c",
+  "at": "2026-12-05T17:14:12.063Z",
+  "label": "Matched v3 jacket collar material to Noor identity palette",
+  "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "6f5dffcbc9c90c3f",
+  "at": "2026-12-05T17:41:44.976Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "6582da8e3e30d0cc",
+  "at": "2026-12-05T19:42:15.505Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v4",
+  "source": "system"
+ },
+ {
+  "rev": 6,
+  "hash": "702b038e44cb771b",
+  "at": "2026-12-05T19:59:56.131Z",
+  "label": "Batch uplift: upgraded anime_player v4 -> v5",
+  "source": "system"
+ },
+ {
+  "rev": 7,
+  "hash": "53718c8e33bf14e6",
+  "at": "2026-12-05T20:18:46.107Z",
+  "label": "Batch uplift: upgraded anime_player v5 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 8,
+  "hash": "5e34b58e3a7082ed",
+  "at": "2026-12-05T20:26:11.046Z",
+  "label": "Batch uplift: upgraded anime_player v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 9,
+  "hash": "44e2368e2c48ef20",
+  "at": "2026-12-05T20:49:47.941Z",
+  "label": "Batch uplift: upgraded anime_player v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 10,
+  "hash": "4c235f8e2ffeb96f",
+  "at": "2026-12-05T21:02:52.320Z",
+  "label": "Batch uplift: upgraded anime_player v8 -> v9",
+  "source": "system"
  }
 ]

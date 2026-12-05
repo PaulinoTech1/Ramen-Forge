@@ -1,0 +1,1574 @@
+{
+ "schemaVersion": 1,
+ "assetId": "noor",
+ "name": "Noor",
+ "category": "character",
+ "tags": [
+  "character",
+  "player",
+  "noor",
+  "anime"
+ ],
+ "template": {
+  "id": "anime_player",
+  "version": 4,
+  "params": {
+   "height": 1,
+   "headSize": 1.15,
+   "build": 0.65,
+   "shoulderWidth": 1,
+   "legLength": 0.9,
+   "eyeSize": 1,
+   "smile": 0.7,
+   "blush": 1,
+   "hairStyle": 2,
+   "hairSpikiness": 1,
+   "hairVolume": 1,
+   "bangs": 1,
+   "headwear": 2,
+   "headbandTails": 1,
+   "apron": 1,
+   "heldItem": 0,
+   "energy": 1,
+   "stride": 0.5,
+   "detail": 1
+  }
+ },
+ "overrides": {},
+ "parts": [],
+ "materials": {
+  "skin": {
+   "id": "skin",
+   "name": "Skin",
+   "color": [
+    0.99,
+    0.82,
+    0.7
+   ],
+   "roughness": 0.7,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "hair": {
+   "id": "hair",
+   "name": "Hair (Noor)",
+   "color": [
+    0.1,
+    0.07,
+    0.06
+   ],
+   "roughness": 0.45,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "identity": {
+   "id": "identity",
+   "name": "Noor identity colour",
+   "color": [
+    0.92,
+    0.92,
+    0.88
+   ],
+   "roughness": 0.75,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "band": {
+   "id": "band",
+   "name": "Headwear",
+   "color": [
+    0.644,
+    0.644,
+    0.616
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "apron": {
+   "id": "apron",
+   "name": "Apron (secondary colour)",
+   "color": [
+    0.968,
+    0.968,
+    0.952
+   ],
+   "roughness": 0.85,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "emblem": {
+   "id": "emblem",
+   "name": "Apron emblem",
+   "color": [
+    1,
+    0.6,
+    0.18
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "pants": {
+   "id": "pants",
+   "name": "Pants",
+   "color": [
+    0.1,
+    0.13,
+    0.18
+   ],
+   "roughness": 0.9,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "shoes": {
+   "id": "shoes",
+   "name": "Sneakers",
+   "color": [
+    0.9,
+    0.28,
+    0.24
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "eyeWhite": {
+   "id": "eyeWhite",
+   "name": "Eye white",
+   "color": [
+    0.99,
+    0.99,
+    0.98
+   ],
+   "roughness": 0.4,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "iris": {
+   "id": "iris",
+   "name": "Iris",
+   "color": [
+    0.35,
+    0.22,
+    0.12
+   ],
+   "roughness": 0.18,
+   "metalness": 0,
+   "texture": "glass"
+  },
+  "pupil": {
+   "id": "pupil",
+   "name": "Pupil / lashes",
+   "color": [
+    0.06,
+    0.06,
+    0.12
+   ],
+   "roughness": 0.5,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "shine": {
+   "id": "shine",
+   "name": "Eye shine",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "roughness": 0.2,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "mouth": {
+   "id": "mouth",
+   "name": "Mouth",
+   "color": [
+    0.55,
+    0.12,
+    0.16
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "blush": {
+   "id": "blush",
+   "name": "Blush",
+   "color": [
+    1,
+    0.55,
+    0.6
+   ],
+   "roughness": 0.8,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "steel": {
+   "id": "steel",
+   "name": "Utensil steel",
+   "color": [
+    0.78,
+    0.8,
+    0.84
+   ],
+   "roughness": 0.2,
+   "metalness": 0.88,
+   "texture": "metal"
+  },
+  "prop": {
+   "id": "prop",
+   "name": "Held prop",
+   "color": [
+    0.98,
+    0.98,
+    0.97
+   ],
+   "roughness": 0.8,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "egg": {
+   "id": "egg",
+   "name": "Egg",
+   "color": [
+    0.98,
+    0.91,
+    0.74
+   ],
+   "roughness": 0.6,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "collar": {
+   "id": "collar",
+   "name": "Jacket collar / trim",
+   "color": [
+    0.626,
+    0.626,
+    0.598
+   ],
+   "roughness": 0.68,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "sole": {
+   "id": "sole",
+   "name": "Sneaker sole",
+   "color": [
+    0.96,
+    0.96,
+    0.94
+   ],
+   "roughness": 0.78,
+   "metalness": 0,
+   "texture": "flat"
+  }
+ },
+ "provenance": {
+  "createdBy": "Ramen Forge",
+  "backend": "procedural-template:anime_player@2",
+  "license": "original (Ramen Forge template)",
+  "sources": []
+ },
+ "group": "players",
+ "animations": [
+  {
+   "id": "idle",
+   "name": "Idle (lively stance)",
+   "duration": 2.4,
+   "loop": true,
+   "engineState": "standing",
+   "notes": "Expressive breathing with gentle weight shift, curious head glance, micro squash-stretch, and floating ribbons.",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 1,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0,
+      "roll": 0,
+      "headYaw": 0,
+      "headRoll": 0,
+      "ribbonLag": 0.05
+     }
+    },
+    {
+     "t": 0.55,
+     "pose": {
+      "root": [
+       0.008,
+       0.014,
+       0
+      ],
+      "lean": -1,
+      "headPitch": -3,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.05,
+       -0.295,
+       0.04
+      ],
+      "handR": [
+       0.05,
+       -0.285,
+       0.05
+      ],
+      "egg": 1,
+      "headYaw": -11,
+      "headRoll": 5,
+      "twist": -3,
+      "roll": 2.5,
+      "squash": 0.03,
+      "ribbonLag": 0.2
+     }
+    },
+    {
+     "t": 1.15,
+     "pose": {
+      "root": [
+       0,
+       -0.006,
+       0
+      ],
+      "lean": 2,
+      "headPitch": 1,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.315,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.315,
+       0.03
+      ],
+      "egg": 1,
+      "headYaw": -4,
+      "headRoll": 1,
+      "twist": 0,
+      "roll": 0,
+      "squash": -0.025,
+      "ribbonLag": -0.05
+     }
+    },
+    {
+     "t": 1.75,
+     "pose": {
+      "root": [
+       -0.008,
+       0.015,
+       0
+      ],
+      "lean": -1,
+      "headPitch": -2.5,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.048,
+       -0.29,
+       0.055
+      ],
+      "handR": [
+       0.052,
+       -0.285,
+       0.045
+      ],
+      "egg": 1,
+      "headYaw": 10,
+      "headRoll": -4.5,
+      "twist": 3.5,
+      "roll": -2.5,
+      "squash": 0.032,
+      "ribbonLag": 0.22
+     }
+    },
+    {
+     "t": 2.4,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 1,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0,
+      "roll": 0,
+      "headYaw": 0,
+      "headRoll": 0,
+      "ribbonLag": 0.05
+     }
+    }
+   ]
+  },
+  {
+   "id": "walk",
+   "name": "Walk (bouncy sprint)",
+   "duration": 0.44,
+   "loop": true,
+   "engineState": "moving (vx/vz != 0), walk speed 4 units/s",
+   "notes": "Contrapposto torso twist, bouncy squash-and-stretch, heel-strike/toe-off ankle pitch, and trailing ribbon whip.",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0.008,
+       -0.015,
+       0
+      ],
+      "lean": 11,
+      "headPitch": -5,
+      "footL": [
+       0,
+       0.004,
+       0.165
+      ],
+      "footR": [
+       0,
+       0.04,
+       -0.175
+      ],
+      "handL": [
+       -0.065,
+       -0.25,
+       -0.15
+      ],
+      "handR": [
+       0.065,
+       -0.18,
+       0.17
+      ],
+      "egg": 1,
+      "footPitchL": 16,
+      "footPitchR": -20,
+      "twist": -14,
+      "roll": 4.5,
+      "headYaw": 6,
+      "squash": -0.04,
+      "ribbonLag": 0.55
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 0.055,
+     "pose": {
+      "root": [
+       0.012,
+       -0.048,
+       0
+      ],
+      "lean": 13,
+      "headPitch": -3,
+      "footL": [
+       0,
+       0,
+       0.095
+      ],
+      "footR": [
+       0,
+       0.085,
+       -0.105
+      ],
+      "handL": [
+       -0.06,
+       -0.26,
+       -0.09
+      ],
+      "handR": [
+       0.06,
+       -0.2,
+       0.11
+      ],
+      "egg": 1,
+      "footPitchL": 0,
+      "footPitchR": -24,
+      "twist": -10,
+      "roll": 5.5,
+      "headYaw": 4,
+      "squash": -0.085,
+      "ribbonLag": 0.85
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 0.11,
+     "pose": {
+      "root": [
+       0,
+       0.022,
+       0
+      ],
+      "lean": 10,
+      "headPitch": -2,
+      "footL": [
+       0,
+       0,
+       -0.005
+      ],
+      "footR": [
+       0,
+       0.145,
+       0.045
+      ],
+      "handL": [
+       -0.052,
+       -0.23,
+       0.03
+      ],
+      "handR": [
+       0.052,
+       -0.23,
+       0.01
+      ],
+      "egg": 1,
+      "footPitchL": -6,
+      "footPitchR": -10,
+      "twist": 2,
+      "roll": 0,
+      "headYaw": 0,
+      "squash": 0.045,
+      "ribbonLag": 0.45
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 0.165,
+     "pose": {
+      "root": [
+       -0.006,
+       0.042,
+       0
+      ],
+      "lean": 12,
+      "headPitch": -4,
+      "footL": [
+       0,
+       0.022,
+       -0.115
+      ],
+      "footR": [
+       0,
+       0.095,
+       0.15
+      ],
+      "handL": [
+       -0.06,
+       -0.19,
+       0.13
+      ],
+      "handR": [
+       0.06,
+       -0.26,
+       -0.1
+      ],
+      "egg": 1,
+      "footPitchL": -22,
+      "footPitchR": 10,
+      "twist": 11,
+      "roll": -3.5,
+      "headYaw": -5,
+      "squash": 0.065,
+      "ribbonLag": 0.7
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 0.22,
+     "pose": {
+      "root": [
+       -0.008,
+       -0.015,
+       0
+      ],
+      "lean": 11,
+      "headPitch": -5,
+      "footL": [
+       0,
+       0.04,
+       -0.175
+      ],
+      "footR": [
+       0,
+       0.004,
+       0.165
+      ],
+      "handL": [
+       -0.065,
+       -0.18,
+       0.17
+      ],
+      "handR": [
+       0.065,
+       -0.25,
+       -0.15
+      ],
+      "egg": 1,
+      "footPitchR": 16,
+      "footPitchL": -20,
+      "twist": 14,
+      "roll": -4.5,
+      "headYaw": -6,
+      "squash": -0.04,
+      "ribbonLag": 0.55
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 0.275,
+     "pose": {
+      "root": [
+       -0.012,
+       -0.048,
+       0
+      ],
+      "lean": 13,
+      "headPitch": -3,
+      "footL": [
+       0,
+       0.085,
+       -0.105
+      ],
+      "footR": [
+       0,
+       0,
+       0.095
+      ],
+      "handL": [
+       -0.06,
+       -0.2,
+       0.11
+      ],
+      "handR": [
+       0.06,
+       -0.26,
+       -0.09
+      ],
+      "egg": 1,
+      "footPitchR": 0,
+      "footPitchL": -24,
+      "twist": 10,
+      "roll": -5.5,
+      "headYaw": -4,
+      "squash": -0.085,
+      "ribbonLag": 0.85
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 0.33,
+     "pose": {
+      "root": [
+       0,
+       0.022,
+       0
+      ],
+      "lean": 10,
+      "headPitch": -2,
+      "footL": [
+       0,
+       0.145,
+       0.045
+      ],
+      "footR": [
+       0,
+       0,
+       -0.005
+      ],
+      "handL": [
+       -0.052,
+       -0.23,
+       0.01
+      ],
+      "handR": [
+       0.052,
+       -0.23,
+       0.03
+      ],
+      "egg": 1,
+      "footPitchR": -6,
+      "footPitchL": -10,
+      "twist": -2,
+      "roll": 0,
+      "headYaw": 0,
+      "squash": 0.045,
+      "ribbonLag": 0.45
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 0.385,
+     "pose": {
+      "root": [
+       0.006,
+       0.042,
+       0
+      ],
+      "lean": 12,
+      "headPitch": -4,
+      "footL": [
+       0,
+       0.095,
+       0.15
+      ],
+      "footR": [
+       0,
+       0.022,
+       -0.115
+      ],
+      "handL": [
+       -0.06,
+       -0.26,
+       -0.1
+      ],
+      "handR": [
+       0.06,
+       -0.19,
+       0.13
+      ],
+      "egg": 1,
+      "footPitchR": -22,
+      "footPitchL": 10,
+      "twist": -11,
+      "roll": 3.5,
+      "headYaw": 5,
+      "squash": 0.065,
+      "ribbonLag": 0.7
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 0.44,
+     "pose": {
+      "root": [
+       0.008,
+       -0.015,
+       0
+      ],
+      "lean": 11,
+      "headPitch": -5,
+      "footL": [
+       0,
+       0.004,
+       0.165
+      ],
+      "footR": [
+       0,
+       0.04,
+       -0.175
+      ],
+      "handL": [
+       -0.065,
+       -0.25,
+       -0.15
+      ],
+      "handR": [
+       0.065,
+       -0.18,
+       0.17
+      ],
+      "egg": 1,
+      "footPitchL": 16,
+      "footPitchR": -20,
+      "twist": -14,
+      "roll": 4.5,
+      "headYaw": 6,
+      "squash": -0.04,
+      "ribbonLag": 0.55
+     },
+     "ease": "smooth"
+    }
+   ]
+  },
+  {
+   "id": "dodge",
+   "name": "Dodge (squash-dash)",
+   "duration": 0.44,
+   "loop": false,
+   "engineState": "dodgeTime > 0 (0.18 s burst at 10 units/s), then recovery",
+   "notes": "Anticipation crouch, explosive stretched dive with banking & ribbon trail, and springy overshoot settle. Zero root motion.",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.05,
+     "pose": {
+      "root": [
+       0,
+       -0.085,
+       -0.02
+      ],
+      "lean": 14,
+      "headPitch": -8,
+      "footL": [
+       -0.02,
+       0,
+       0.03
+      ],
+      "footR": [
+       0.02,
+       0,
+       -0.02
+      ],
+      "handL": [
+       -0.09,
+       -0.2,
+       0.12
+      ],
+      "handR": [
+       0.09,
+       -0.2,
+       0.12
+      ],
+      "egg": 1,
+      "twist": -12,
+      "roll": 6,
+      "squash": -0.15,
+      "ribbonLag": -0.3
+     },
+     "ease": "anticipation"
+    },
+    {
+     "t": 0.11,
+     "pose": {
+      "root": [
+       0,
+       -0.075,
+       0.1
+      ],
+      "lean": 30,
+      "headPitch": -20,
+      "footL": [
+       -0.03,
+       0.05,
+       0.18
+      ],
+      "footR": [
+       0.03,
+       0.12,
+       -0.21
+      ],
+      "handL": [
+       -0.16,
+       -0.16,
+       -0.22
+      ],
+      "handR": [
+       0.16,
+       -0.16,
+       -0.22
+      ],
+      "egg": 1,
+      "twist": 14,
+      "roll": -11,
+      "headYaw": -8,
+      "squash": 0.14,
+      "footPitchL": -18,
+      "footPitchR": -28,
+      "ribbonLag": 1
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 0.2,
+     "pose": {
+      "root": [
+       0,
+       -0.115,
+       0.07
+      ],
+      "lean": 24,
+      "headPitch": -14,
+      "footL": [
+       -0.04,
+       0,
+       0.16
+      ],
+      "footR": [
+       0.04,
+       0.03,
+       -0.18
+      ],
+      "handL": [
+       -0.24,
+       -0.12,
+       -0.08
+      ],
+      "handR": [
+       0.24,
+       -0.12,
+       -0.08
+      ],
+      "egg": 1,
+      "twist": 8,
+      "roll": -6,
+      "squash": 0.06,
+      "footPitchL": 14,
+      "footPitchR": -16,
+      "ribbonLag": 0.85
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 0.29,
+     "pose": {
+      "root": [
+       0,
+       -0.055,
+       0.02
+      ],
+      "lean": 8,
+      "headPitch": -4,
+      "footL": [
+       -0.02,
+       0,
+       0.06
+      ],
+      "footR": [
+       0.02,
+       0.04,
+       -0.04
+      ],
+      "handL": [
+       -0.08,
+       -0.26,
+       0.06
+      ],
+      "handR": [
+       0.08,
+       -0.26,
+       0.06
+      ],
+      "egg": 1,
+      "twist": -3,
+      "roll": 2,
+      "squash": -0.1,
+      "ribbonLag": 0.35
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 0.36,
+     "pose": {
+      "root": [
+       0,
+       0.018,
+       0
+      ],
+      "lean": -4,
+      "headPitch": 2,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0.045,
+      "ribbonLag": -0.15
+     },
+     "ease": "overshoot"
+    },
+    {
+     "t": 0.44,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1
+     },
+     "ease": "smooth"
+    }
+   ]
+  },
+  {
+   "id": "throw_charge",
+   "name": "Throw charge (coil)",
+   "duration": 0.56,
+   "loop": true,
+   "engineState": "charging",
+   "notes": "Deep coiled pitcher wind-up with pulsing squash tension and fluttering ribbons.",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       -0.038,
+       -0.02
+      ],
+      "lean": -10,
+      "headPitch": -5,
+      "footL": [
+       -0.02,
+       0.02,
+       0.13
+      ],
+      "footR": [
+       0.02,
+       0,
+       -0.09
+      ],
+      "handL": [
+       -0.12,
+       -0.05,
+       0.24
+      ],
+      "handR": [
+       0.1,
+       0.14,
+       -0.2
+      ],
+      "egg": 1,
+      "twist": -30,
+      "roll": -6,
+      "headYaw": 20,
+      "headRoll": 4,
+      "footPitchL": 10,
+      "footPitchR": 0,
+      "squash": -0.09,
+      "ribbonLag": -0.35
+     }
+    },
+    {
+     "t": 0.28,
+     "pose": {
+      "root": [
+       0,
+       -0.048,
+       -0.025
+      ],
+      "lean": -10,
+      "headPitch": -5,
+      "footL": [
+       -0.02,
+       0.02,
+       0.13
+      ],
+      "footR": [
+       0.02,
+       0,
+       -0.09
+      ],
+      "handL": [
+       -0.12,
+       -0.05,
+       0.24
+      ],
+      "handR": [
+       0.11,
+       0.165,
+       -0.22
+      ],
+      "egg": 1,
+      "twist": -34,
+      "roll": -6,
+      "headYaw": 20,
+      "headRoll": 4,
+      "footPitchL": 10,
+      "footPitchR": 0,
+      "squash": -0.12,
+      "ribbonLag": -0.5
+     }
+    },
+    {
+     "t": 0.56,
+     "pose": {
+      "root": [
+       0,
+       -0.038,
+       -0.02
+      ],
+      "lean": -10,
+      "headPitch": -5,
+      "footL": [
+       -0.02,
+       0.02,
+       0.13
+      ],
+      "footR": [
+       0.02,
+       0,
+       -0.09
+      ],
+      "handL": [
+       -0.12,
+       -0.05,
+       0.24
+      ],
+      "handR": [
+       0.1,
+       0.14,
+       -0.2
+      ],
+      "egg": 1,
+      "twist": -30,
+      "roll": -6,
+      "headYaw": 20,
+      "headRoll": 4,
+      "footPitchL": 10,
+      "footPitchR": 0,
+      "squash": -0.09,
+      "ribbonLag": -0.35
+     }
+    }
+   ]
+  },
+  {
+   "id": "throw",
+   "name": "Throw egg (whip)",
+   "duration": 0.68,
+   "loop": false,
+   "engineState": "throw released",
+   "notes": "Pitcher coil -> explosive whip-crack uncoil (egg released at 0.42 s) -> cross-body follow-through & springy settle.",
+   "keys": [
+    {
+     "t": 0,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1
+     }
+    },
+    {
+     "t": 0.1,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.08,
+       -0.14,
+       0.05
+      ],
+      "egg": 1,
+      "twist": -10,
+      "squash": -0.04
+     }
+    },
+    {
+     "t": 0.29,
+     "pose": {
+      "root": [
+       0,
+       -0.038,
+       -0.02
+      ],
+      "lean": -10,
+      "headPitch": -5,
+      "footL": [
+       -0.02,
+       0.02,
+       0.13
+      ],
+      "footR": [
+       0.02,
+       0,
+       -0.09
+      ],
+      "handL": [
+       -0.12,
+       -0.05,
+       0.24
+      ],
+      "handR": [
+       0.1,
+       0.14,
+       -0.2
+      ],
+      "egg": 1,
+      "twist": -34,
+      "roll": -6,
+      "headYaw": 20,
+      "headRoll": 4,
+      "footPitchL": 10,
+      "footPitchR": 0,
+      "squash": -0.12,
+      "ribbonLag": -0.35
+     },
+     "ease": "anticipation"
+    },
+    {
+     "t": 0.39,
+     "pose": {
+      "root": [
+       0,
+       -0.01,
+       0.04
+      ],
+      "lean": 15,
+      "headPitch": -8,
+      "footL": [
+       0,
+       0,
+       0.13
+      ],
+      "footR": [
+       0,
+       0.03,
+       -0.09
+      ],
+      "handL": [
+       -0.14,
+       -0.16,
+       0.02
+      ],
+      "handR": [
+       0.04,
+       0.12,
+       0.32
+      ],
+      "egg": 1,
+      "twist": 22,
+      "roll": 8,
+      "headYaw": -12,
+      "footPitchR": -18,
+      "squash": 0.11,
+      "ribbonLag": 0.9
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 0.43,
+     "pose": {
+      "root": [
+       0,
+       -0.025,
+       0.04
+      ],
+      "lean": 18,
+      "headPitch": -6,
+      "footL": [
+       0,
+       0,
+       0.13
+      ],
+      "footR": [
+       0,
+       0.04,
+       -0.07
+      ],
+      "handL": [
+       -0.14,
+       -0.2,
+       -0.02
+      ],
+      "handR": [
+       -0.02,
+       0.04,
+       0.33
+      ],
+      "egg": 0.05,
+      "twist": 28,
+      "roll": 9,
+      "headYaw": -14,
+      "footPitchR": -22,
+      "squash": 0.08,
+      "ribbonLag": 1
+     },
+     "ease": "linear"
+    },
+    {
+     "t": 0.53,
+     "pose": {
+      "root": [
+       0,
+       -0.042,
+       0.02
+      ],
+      "lean": 16,
+      "headPitch": -3,
+      "footL": [
+       0,
+       0,
+       0.11
+      ],
+      "footR": [
+       0,
+       0.02,
+       -0.04
+      ],
+      "handL": [
+       -0.13,
+       -0.26,
+       -0.07
+      ],
+      "handR": [
+       -0.12,
+       -0.14,
+       0.22
+      ],
+      "egg": 0.05,
+      "twist": 22,
+      "roll": 5,
+      "headYaw": -8,
+      "squash": -0.07,
+      "ribbonLag": 0.55
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 0.62,
+     "pose": {
+      "root": [
+       0,
+       0.012,
+       0
+      ],
+      "lean": -2,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 0.05,
+      "twist": -4,
+      "squash": 0.03,
+      "ribbonLag": -0.1
+     },
+     "ease": "overshoot"
+    },
+    {
+     "t": 0.68,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1
+     },
+     "ease": "smooth"
+    }
+   ]
+  }
+ ],
+ "notes": "Player 5: the late-night ramen courier, lantern lit. Identity and secondary palette follow the reference player roster. Five editable clips; walk foot sliding remains an authoring limitation."
+}

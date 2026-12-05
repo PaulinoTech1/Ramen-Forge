@@ -5,5 +5,68 @@
   "at": "2026-11-14T05:53:49.411Z",
   "label": "Created Lou from shared template",
   "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "ec4970976bfbbc79",
+  "at": "2026-12-05T17:11:01.082Z",
+  "label": "Batch uplift: upgraded anime_player v2 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "e49c5e16ee609064",
+  "at": "2026-12-05T17:14:12.082Z",
+  "label": "Matched v3 jacket collar material to Lou identity palette",
+  "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "1ea83ed9a65a3289",
+  "at": "2026-12-05T17:41:44.972Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "0d50a18dd741ea60",
+  "at": "2026-12-05T19:42:15.501Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v4",
+  "source": "system"
+ },
+ {
+  "rev": 6,
+  "hash": "17f7ca8ddddaddaf",
+  "at": "2026-12-05T19:59:56.128Z",
+  "label": "Batch uplift: upgraded anime_player v4 -> v5",
+  "source": "system"
+ },
+ {
+  "rev": 7,
+  "hash": "fb3f538dccd02e7a",
+  "at": "2026-12-05T20:18:46.104Z",
+  "label": "Batch uplift: upgraded anime_player v5 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 8,
+  "hash": "06027c8dd3819c81",
+  "at": "2026-12-05T20:26:11.042Z",
+  "label": "Batch uplift: upgraded anime_player v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 9,
+  "hash": "3158458dec0ea80c",
+  "at": "2026-12-05T20:49:47.938Z",
+  "label": "Batch uplift: upgraded anime_player v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 10,
+  "hash": "38996e8defc4725b",
+  "at": "2026-12-05T21:02:52.316Z",
+  "label": "Batch uplift: upgraded anime_player v8 -> v9",
+  "source": "system"
  }
 ]

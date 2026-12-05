@@ -12,7 +12,10 @@
     "capture": "electron . --capture",
     "test": "vitest run --globals",
     "typecheck": "tsc -p .",
-    "forge": "tsx cli/forge.ts"
+    "forge": "tsx cli/forge.ts",
+    "uplift": "tsx cli/uplift-batch.ts",
+    "create-npcs": "tsx cli/create-npcs.ts",
+    "agent": "tsx cli/agent.ts"
   },
   "license": "UNLICENSED",
   "type": "module",

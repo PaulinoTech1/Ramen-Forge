@@ -5,5 +5,68 @@
   "at": "2026-11-14T05:53:49.399Z",
   "label": "Created Pax from shared template",
   "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "b0025a5ee3daf63c",
+  "at": "2026-12-05T17:11:01.090Z",
+  "label": "Batch uplift: upgraded anime_player v2 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "cc4e1029cf620e9f",
+  "at": "2026-12-05T17:14:12.067Z",
+  "label": "Matched v3 jacket collar material to Pax identity palette",
+  "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "e3265c25837e0082",
+  "at": "2026-12-05T17:41:44.983Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "9608fbcd4a472bef",
+  "at": "2026-12-05T19:42:15.512Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v4",
+  "source": "system"
+ },
+ {
+  "rev": 6,
+  "hash": "8ec7d2cd469161a0",
+  "at": "2026-12-05T19:59:56.139Z",
+  "label": "Batch uplift: upgraded anime_player v4 -> v5",
+  "source": "system"
+ },
+ {
+  "rev": 7,
+  "hash": "8412adcd3fec37c1",
+  "at": "2026-12-05T20:18:46.115Z",
+  "label": "Batch uplift: upgraded anime_player v5 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 8,
+  "hash": "7cb684cd3c1fa5ba",
+  "at": "2026-12-05T20:26:11.054Z",
+  "label": "Batch uplift: upgraded anime_player v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 9,
+  "hash": "ba109fcd5f13e99b",
+  "at": "2026-12-05T20:49:47.949Z",
+  "label": "Batch uplift: upgraded anime_player v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 10,
+  "hash": "af6876cd5879434c",
+  "at": "2026-12-05T21:02:52.328Z",
+  "label": "Batch uplift: upgraded anime_player v8 -> v9",
+  "source": "system"
  }
 ]

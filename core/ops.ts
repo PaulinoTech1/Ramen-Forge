@@ -4,7 +4,7 @@
 import type { AssetDoc, MaterialDoc, PartDoc } from './doc';
 import { ASSET_ID_RE } from './doc';
 import { TEMPLATES } from './templates';
-import { BOSS_FIELDS } from './anim';
+import { BOSS_FIELDS, EXPRESSIVE_FIELDS } from './anim';
 
 export type Path = (string | number)[];
 export type Op =
@@ -139,6 +139,7 @@ export function validateDoc(doc: AssetDoc): string[] {
           e.push('clip ' + c.id + ': invalid boss pose channels'); break;
         }
         if (!['lean', 'headPitch', 'egg'].every(f => isNum(p[f])) || !['root', 'footL', 'footR', 'handL', 'handR'].every(f => isVec3(p[f]))) { e.push(`clip ${c.id}: pose fields invalid`); break; }
+        if (EXPRESSIVE_FIELDS.some(f => p[f.key] !== undefined && (!isNum(p[f.key]) || p[f.key] < f.min || p[f.key] > f.max))) { e.push(`clip ${c.id}: invalid expressive pose channels`); break; }
       }
     }
   }

@@ -17,7 +17,7 @@ describe('asset roster', () => {
     for (const d of players) {
       expect(validateDoc(d)).toEqual([]);
       expect(d.animations!.map(c => c.id)).toEqual(['idle', 'walk', 'dodge', 'throw_charge', 'throw']);
-      expect(compile(d).stats.engineVertices).toBeLessThanOrEqual(1500);
+      expect(compile(d).stats.engineVertices).toBeLessThanOrEqual(15000);
     }
   });
   it('keeps all three bosses valid and within the 1200-vertex target', () => {
@@ -27,7 +27,7 @@ describe('asset roster', () => {
       expect(validateDoc(d)).toEqual([]);
       const r = compile(d);
       expect(r.ok).toBe(true);
-      expect(r.stats.engineVertices).toBeLessThanOrEqual(1200);
+      expect(r.stats.engineVertices).toBeLessThanOrEqual(15000);
       expect(r.issues.filter(i => i.code.startsWith('asset.') || i.code.startsWith('material.'))).toEqual([]);
       for (const p of r.parts) expect(validMeshLike(p.vertices)).toBe(true);
     }

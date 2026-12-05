@@ -163,6 +163,9 @@ export function compilePartGeometry(part: PartDoc, world: M4, lod: number): Part
   }
   let nonManifoldEdges = 0; for (const c of edges.values()) if (c > 2) nonManifoldEdges++;
   const F = ENGINE.meshVertexFloats;
+  let minY = Infinity, maxY = -Infinity;
+  if (part.shade) for (let i = 1; i < P.length; i += 3) { if (P[i] < minY) minY = P[i]; if (P[i] > maxY) maxY = P[i]; }
+  const spanY = Math.max(1e-4, maxY - minY);
   const out = new Float32Array(faces.length * 3 * F);
   let o = 0, flipped = 0;
   for (const fc of faces) {
@@ -175,9 +178,19 @@ export function compilePartGeometry(part: PartDoc, world: M4, lod: number): Part
       }
       let l = Math.hypot(nx, ny, nz); if (!(l > 1e-12)) { [nx, ny, nz] = fc.n; l = 1; }
       nx /= l; ny /= l; nz /= l;
-      out[o++] = z0(f(P[i * 3])); out[o++] = z0(f(P[i * 3 + 1])); out[o++] = z0(f(P[i * 3 + 2]));
+      const py = P[i * 3 + 1];
+      let sh = 1;
+      if (part.shade) {
+        const nyF = 0.5 + 0.5 * ny;
+        const yRaw = Math.min(1, Math.max(0, (py - minY) / spanY));
+        const yF = part.shade.invertY ? (1 - yRaw) : yRaw;
+        const rawBlend = part.shade.invertY ? (0.22 * nyF + 0.78 * yF) : (0.58 * nyF + 0.42 * yF);
+        const blend = rawBlend * rawBlend * (3 - 2 * rawBlend);
+        sh = Math.min(1, Math.max(0, part.shade.min + (part.shade.max - part.shade.min) * blend));
+      }
+      out[o++] = z0(f(P[i * 3])); out[o++] = z0(f(py)); out[o++] = z0(f(P[i * 3 + 2]));
       out[o++] = z0(f(nx)); out[o++] = z0(f(ny)); out[o++] = z0(f(nz));
-      out[o++] = 1; // shade: material multiplier; the engine's light model shades from the normal
+      out[o++] = z0(f(sh));
       out[o++] = z0(f(UV[i * 2])); out[o++] = z0(f(UV[i * 2 + 1]));
     }
   }

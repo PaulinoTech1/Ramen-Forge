@@ -1,0 +1,196 @@
+{
+ "schemaVersion": 1,
+ "assetId": "ramen_bowl",
+ "name": "Ramen Bowl (hero prop)",
+ "category": "prop",
+ "tags": [
+  "prop",
+  "ramen",
+  "bowl",
+  "hero"
+ ],
+ "template": {
+  "id": "ramen_bowl",
+  "version": 4,
+  "params": {
+   "radius": 1,
+   "depth": 1,
+   "flare": 1,
+   "noodles": 3,
+   "egg": 1,
+   "chashu": 2,
+   "naruto": 1,
+   "nori": 1,
+   "chopsticks": 1,
+   "detail": 1
+  }
+ },
+ "overrides": {},
+ "parts": [],
+ "materials": {
+  "ceramic": {
+   "id": "ceramic",
+   "name": "Glazed ceramic (outer)",
+   "color": [
+    0.68,
+    0.12,
+    0.1
+   ],
+   "roughness": 0.22,
+   "metalness": 0,
+   "texture": "glass"
+  },
+  "rimGold": {
+   "id": "rimGold",
+   "name": "Gold rim accent",
+   "color": [
+    0.92,
+    0.72,
+    0.22
+   ],
+   "roughness": 0.2,
+   "metalness": 0.72,
+   "texture": "metal"
+  },
+  "glaze": {
+   "id": "glaze",
+   "name": "Cream glaze (inner)",
+   "color": [
+    0.94,
+    0.9,
+    0.82
+   ],
+   "roughness": 0.2,
+   "metalness": 0,
+   "texture": "glass"
+  },
+  "broth": {
+   "id": "broth",
+   "name": "Tonkotsu broth",
+   "color": [
+    0.86,
+    0.62,
+    0.3
+   ],
+   "roughness": 0.14,
+   "metalness": 0,
+   "texture": "glass"
+  },
+  "noodle": {
+   "id": "noodle",
+   "name": "Noodles",
+   "color": [
+    0.98,
+    0.86,
+    0.48
+   ],
+   "roughness": 0.55,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "eggWhite": {
+   "id": "eggWhite",
+   "name": "Egg white",
+   "color": [
+    0.98,
+    0.96,
+    0.9
+   ],
+   "roughness": 0.45,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "yolk": {
+   "id": "yolk",
+   "name": "Jammy yolk",
+   "color": [
+    1,
+    0.55,
+    0.08
+   ],
+   "roughness": 0.32,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "chashu": {
+   "id": "chashu",
+   "name": "Chashu",
+   "color": [
+    0.64,
+    0.34,
+    0.22
+   ],
+   "roughness": 0.62,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "naruto": {
+   "id": "naruto",
+   "name": "Narutomaki",
+   "color": [
+    0.98,
+    0.95,
+    0.93
+   ],
+   "roughness": 0.55,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "narutoSwirl": {
+   "id": "narutoSwirl",
+   "name": "Naruto swirl",
+   "color": [
+    0.94,
+    0.34,
+    0.52
+   ],
+   "roughness": 0.55,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "nori": {
+   "id": "nori",
+   "name": "Nori",
+   "color": [
+    0.06,
+    0.11,
+    0.08
+   ],
+   "roughness": 0.88,
+   "metalness": 0,
+   "texture": "flat"
+  },
+  "scallion": {
+   "id": "scallion",
+   "name": "Scallion (negi)",
+   "color": [
+    0.22,
+    0.66,
+    0.2
+   ],
+   "roughness": 0.5,
+   "metalness": 0,
+   "texture": "foliage"
+  },
+  "wood": {
+   "id": "wood",
+   "name": "Chopstick wood",
+   "color": [
+    0.74,
+    0.54,
+    0.3
+   ],
+   "roughness": 0.75,
+   "metalness": 0,
+   "texture": "wood"
+  }
+ },
+ "provenance": {
+  "createdBy": "Ramen Forge",
+  "backend": "procedural-template:ramen_bowl@2",
+  "license": "original (Ramen Forge template)",
+  "sources": []
+ },
+ "group": "props",
+ "notes": "Stylized v2 ceramic ramen donburi with gold rim, dual nori, scallions, chashu, egg, narutomaki and chopsticks (< 900 vertices)."
+}

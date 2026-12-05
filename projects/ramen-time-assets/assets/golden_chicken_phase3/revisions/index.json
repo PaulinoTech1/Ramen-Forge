@@ -19,5 +19,61 @@
   "at": "2026-11-14T06:45:16.772Z",
   "label": "Mythic redesign: Phase 3 - Deranged Poltriumph; idle and four distinct attacks (v4)",
   "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "4cb2d610c93178ea",
+  "at": "2026-12-05T17:11:01.072Z",
+  "label": "Batch uplift: upgraded golden_chicken v3 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "d0ee60d8116ef4e6",
+  "at": "2026-12-05T17:41:44.961Z",
+  "label": "Batch uplift: upgraded golden_chicken v6 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 6,
+  "hash": "add39bcecf2dfa5f",
+  "at": "2026-12-05T19:42:15.490Z",
+  "label": "Batch uplift: upgraded golden_chicken v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 7,
+  "hash": "039a2f221ebac65a",
+  "at": "2026-12-05T19:59:56.117Z",
+  "label": "Batch uplift: upgraded golden_chicken v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 8,
+  "hash": "a5da36ff4505e391",
+  "at": "2026-12-05T20:18:46.092Z",
+  "label": "Batch uplift: upgraded golden_chicken v8 -> v9",
+  "source": "system"
+ },
+ {
+  "rev": 9,
+  "hash": "da8cd675ee165d03",
+  "at": "2026-12-05T20:26:11.031Z",
+  "label": "Batch uplift: upgraded golden_chicken v9 -> v10",
+  "source": "system"
+ },
+ {
+  "rev": 10,
+  "hash": "3f874025fec1cce4",
+  "at": "2026-12-05T20:49:47.926Z",
+  "label": "Batch uplift: upgraded golden_chicken v10 -> v11",
+  "source": "system"
+ },
+ {
+  "rev": 11,
+  "hash": "20ff3c03961c68d9",
+  "at": "2026-12-05T21:02:52.305Z",
+  "label": "Batch uplift: upgraded golden_chicken v11 -> v12",
+  "source": "system"
  }
 ]

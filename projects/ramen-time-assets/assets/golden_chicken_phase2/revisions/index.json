@@ -26,5 +26,61 @@
   "at": "2026-11-14T14:09:32.084Z",
   "label": "Phase 2 correction: yellow plumage, dark accents, stronger continuous black flames",
   "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "ab404a8de6461b75",
+  "at": "2026-12-05T17:11:01.068Z",
+  "label": "Batch uplift: upgraded golden_chicken v5 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 6,
+  "hash": "54f4c041183c1955",
+  "at": "2026-12-05T17:41:44.957Z",
+  "label": "Batch uplift: upgraded golden_chicken v6 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 7,
+  "hash": "7ba7042d59d0466c",
+  "at": "2026-12-05T19:42:15.485Z",
+  "label": "Batch uplift: upgraded golden_chicken v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 8,
+  "hash": "748d2c92836eefe5",
+  "at": "2026-12-05T19:59:56.112Z",
+  "label": "Batch uplift: upgraded golden_chicken v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 9,
+  "hash": "4fc265c01703fc9e",
+  "at": "2026-12-05T20:18:46.088Z",
+  "label": "Batch uplift: upgraded golden_chicken v8 -> v9",
+  "source": "system"
+ },
+ {
+  "rev": 10,
+  "hash": "d2de201eaf0b658a",
+  "at": "2026-12-05T20:26:11.027Z",
+  "label": "Batch uplift: upgraded golden_chicken v9 -> v10",
+  "source": "system"
+ },
+ {
+  "rev": 11,
+  "hash": "9bae01e343930e81",
+  "at": "2026-12-05T20:49:47.922Z",
+  "label": "Batch uplift: upgraded golden_chicken v10 -> v11",
+  "source": "system"
+ },
+ {
+  "rev": 12,
+  "hash": "0bfed7aac4128cec",
+  "at": "2026-12-05T21:02:52.301Z",
+  "label": "Batch uplift: upgraded golden_chicken v11 -> v12",
+  "source": "system"
  }
 ]

@@ -10,7 +10,7 @@
  ],
  "template": {
   "id": "golden_chicken",
-  "version": 4,
+  "version": 12,
   "params": {
    "phase": 1,
    "bodyWidth": 0.95,
@@ -42,8 +42,8 @@
     0.62,
     0.12
    ],
-   "roughness": 0.45,
-   "metalness": 0.4,
+   "roughness": 0.26,
+   "metalness": 0.56,
    "texture": "flat"
   },
   "goldLight": {
@@ -162,9 +162,9 @@
     0.82,
     0.32
    ],
-   "roughness": 0.3,
-   "metalness": 0.1,
-   "texture": "flat",
+   "roughness": 0.22,
+   "metalness": 0.65,
+   "texture": "metal",
    "emissive": 0
   },
   "flame": {
@@ -187,9 +187,9 @@
     0.76,
     0.23
    ],
-   "roughness": 0.3,
-   "metalness": 0.45,
-   "texture": "flat"
+   "roughness": 0.22,
+   "metalness": 0.65,
+   "texture": "metal"
   }
  },
  "provenance": {
@@ -250,11 +250,103 @@
      }
     },
     {
+     "t": 0.6,
+     "pose": {
+      "root": [
+       0,
+       0.022,
+       0
+      ],
+      "lean": 0,
+      "headPitch": -4,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "headYaw": -10,
+      "twist": -4,
+      "squash": 0.04,
+      "ribbonLag": 0.2,
+      "boss": {
+       "wingL": 6,
+       "wingR": 4,
+       "reach": 0,
+       "tail": -4,
+       "jaw": 0,
+       "headRoll": 3,
+       "flame": 0
+      }
+     }
+    },
+    {
      "t": 1.2,
      "pose": {
       "root": [
        0,
-       0.018,
+       -0.005,
+       0
+      ],
+      "lean": 0,
+      "headPitch": 1,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "headYaw": 0,
+      "twist": 0,
+      "squash": -0.03,
+      "ribbonLag": -0.1,
+      "boss": {
+       "wingL": 2,
+       "wingR": 2,
+       "reach": 0,
+       "tail": 2,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     }
+    },
+    {
+     "t": 1.8,
+     "pose": {
+      "root": [
+       0,
+       0.024,
        0
       ],
       "lean": 0,
@@ -280,13 +372,17 @@
        0.03
       ],
       "egg": 1,
+      "headYaw": 11,
+      "twist": 4,
+      "squash": 0.04,
+      "ribbonLag": 0.25,
       "boss": {
        "wingL": 4,
-       "wingR": 4,
+       "wingR": 7,
        "reach": 0,
-       "tail": -3,
+       "tail": -5,
        "jaw": 0,
-       "headRoll": 0,
+       "headRoll": -3,
        "flame": 0
       }
      }
@@ -334,12 +430,12 @@
      }
     }
    ],
-   "notes": "Measured breathing and a proud, steady gaze."
+   "notes": "Proud breathing, majestic arena survey, halo shimmer, and subtle wing fluff."
   },
   {
    "id": "golden_cluck",
    "name": "Royal decree (cluck)",
-   "duration": 1.15,
+   "duration": 1.2,
    "loop": false,
    "engineState": "golden_cluck",
    "keys": [
@@ -386,15 +482,15 @@
      }
     },
     {
-     "t": 0.3,
+     "t": 0.24,
      "pose": {
       "root": [
        0,
-       0,
+       -0.04,
        0
       ],
-      "lean": -5,
-      "headPitch": -16,
+      "lean": -8,
+      "headPitch": -20,
       "footL": [
        0,
        0,
@@ -416,26 +512,118 @@
        0.03
       ],
       "egg": 1,
+      "squash": -0.12,
+      "ribbonLag": -0.3,
       "boss": {
-       "wingL": 12,
-       "wingR": 12,
+       "wingL": 16,
+       "wingR": 16,
        "reach": 0,
-       "tail": 0,
+       "tail": 10,
        "jaw": 0.15,
        "headRoll": 0,
        "flame": 0
       }
-     }
+     },
+     "ease": "anticipation"
     },
     {
-     "t": 0.48,
+     "t": 0.42,
      "pose": {
       "root": [
+       0,
+       0.05,
+       0.04
+      ],
+      "lean": 6,
+      "headPitch": 10,
+      "footL": [
        0,
        0,
        0
       ],
-      "lean": 0,
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0.14,
+      "ribbonLag": 0.8,
+      "boss": {
+       "wingL": 34,
+       "wingR": 34,
+       "reach": 0,
+       "tail": -12,
+       "jaw": 1,
+       "headRoll": 0,
+       "flame": 0
+      }
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 0.58,
+     "pose": {
+      "root": [
+       0,
+       -0.02,
+       0
+      ],
+      "lean": -5,
+      "headPitch": -12,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": -0.08,
+      "boss": {
+       "wingL": 18,
+       "wingR": 18,
+       "reach": 0,
+       "tail": 6,
+       "jaw": 0.25,
+       "headRoll": 0,
+       "flame": 0
+      }
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 0.74,
+     "pose": {
+      "root": [
+       0,
+       0.05,
+       0.05
+      ],
+      "lean": 8,
       "headPitch": 8,
       "footL": [
        0,
@@ -458,27 +646,30 @@
        0.03
       ],
       "egg": 1,
+      "squash": 0.13,
+      "ribbonLag": 0.75,
       "boss": {
-       "wingL": 24,
-       "wingR": 24,
+       "wingL": 32,
+       "wingR": 32,
        "reach": 0,
-       "tail": 0,
-       "jaw": 1,
+       "tail": -14,
+       "jaw": 0.95,
        "headRoll": 0,
        "flame": 0
       }
-     }
+     },
+     "ease": "snap"
     },
     {
-     "t": 0.62,
+     "t": 0.96,
      "pose": {
       "root": [
        0,
        0,
        0
       ],
-      "lean": 0,
-      "headPitch": -6,
+      "lean": -2,
+      "headPitch": 0,
       "footL": [
        0,
        0,
@@ -500,61 +691,22 @@
        0.03
       ],
       "egg": 1,
+      "squash": -0.05,
+      "ribbonLag": -0.2,
       "boss": {
-       "wingL": 18,
-       "wingR": 18,
+       "wingL": -4,
+       "wingR": -4,
        "reach": 0,
-       "tail": 0,
-       "jaw": 0.35,
+       "tail": 4,
+       "jaw": 0,
        "headRoll": 0,
        "flame": 0
       }
-     }
+     },
+     "ease": "overshoot"
     },
     {
-     "t": 0.76,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": 6,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 23,
-       "wingR": 23,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0.85,
-       "headRoll": 0,
-       "flame": 0
-      }
-     }
-    },
-    {
-     "t": 1.15,
+     "t": 1.2,
      "pose": {
       "root": [
        0,
@@ -593,15 +745,16 @@
        "headRoll": 0,
        "flame": 0
       }
-     }
+     },
+     "ease": "smooth"
     }
    ],
-   "notes": "Visual attack clip with wind-up, strike and recovery. Returns to the base pose. Game combat, projectiles and collision are not implemented by this asset."
+   "notes": "Spyro-tier visual attack clip with squash anticipation, snappy strike, secondary overlap and elastic recovery. Returns cleanly to rest pose."
   },
   {
    "id": "golden_fire",
    "name": "Solar breath",
-   "duration": 1.4,
+   "duration": 1.45,
    "loop": false,
    "engineState": "golden_fire",
    "keys": [
@@ -648,15 +801,15 @@
      }
     },
     {
-     "t": 0.35,
+     "t": 0.32,
      "pose": {
       "root": [
        0,
-       0,
-       0
+       -0.05,
+       -0.04
       ],
-      "lean": -8,
-      "headPitch": -22,
+      "lean": -12,
+      "headPitch": -26,
       "footL": [
        0,
        0,
@@ -678,19 +831,68 @@
        0.03
       ],
       "egg": 1,
+      "squash": -0.15,
+      "ribbonLag": -0.45,
       "boss": {
-       "wingL": 25,
-       "wingR": 25,
+       "wingL": 32,
+       "wingR": 32,
        "reach": 0,
-       "tail": 12,
+       "tail": 18,
        "jaw": 0,
        "headRoll": 0,
        "flame": 0
       }
-     }
+     },
+     "ease": "anticipation"
     },
     {
-     "t": 0.58,
+     "t": 0.52,
+     "pose": {
+      "root": [
+       0,
+       0.04,
+       0.1
+      ],
+      "lean": 16,
+      "headPitch": 14,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0.16,
+      "twist": 8,
+      "ribbonLag": 0.95,
+      "boss": {
+       "wingL": 52,
+       "wingR": 52,
+       "reach": 0,
+       "tail": -14,
+       "jaw": 1,
+       "headRoll": 0,
+       "flame": 0
+      }
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 0.86,
      "pose": {
       "root": [
        0,
@@ -698,7 +900,7 @@
        0.08
       ],
       "lean": 12,
-      "headPitch": 12,
+      "headPitch": 10,
       "footL": [
        0,
        0,
@@ -720,27 +922,31 @@
        0.03
       ],
       "egg": 1,
+      "squash": 0.08,
+      "twist": -8,
+      "ribbonLag": 0.65,
       "boss": {
-       "wingL": 40,
-       "wingR": 40,
+       "wingL": 44,
+       "wingR": 48,
        "reach": 0,
-       "tail": -8,
-       "jaw": 1,
+       "tail": -10,
+       "jaw": 0.9,
        "headRoll": 0,
        "flame": 0
       }
-     }
+     },
+     "ease": "smooth"
     },
     {
-     "t": 0.94,
+     "t": 1.16,
      "pose": {
       "root": [
        0,
        0,
        0
       ],
-      "lean": 8,
-      "headPitch": 8,
+      "lean": -3,
+      "headPitch": 0,
       "footL": [
        0,
        0,
@@ -762,19 +968,22 @@
        0.03
       ],
       "egg": 1,
+      "squash": -0.06,
+      "ribbonLag": -0.2,
       "boss": {
-       "wingL": 32,
-       "wingR": 32,
+       "wingL": -6,
+       "wingR": -6,
        "reach": 0,
-       "tail": 0,
-       "jaw": 0.8,
+       "tail": 6,
+       "jaw": 0,
        "headRoll": 0,
        "flame": 0
       }
-     }
+     },
+     "ease": "overshoot"
     },
     {
-     "t": 1.4,
+     "t": 1.45,
      "pose": {
       "root": [
        0,
@@ -813,10 +1022,11 @@
        "headRoll": 0,
        "flame": 0
       }
-     }
+     },
+     "ease": "smooth"
     }
    ],
-   "notes": "Visual attack clip with wind-up, strike and recovery. Returns to the base pose. Game combat, projectiles and collision are not implemented by this asset."
+   "notes": "Spyro-tier visual attack clip with squash anticipation, snappy strike, secondary overlap and elastic recovery. Returns cleanly to rest pose."
   },
   {
    "id": "golden_electric",
@@ -868,15 +1078,15 @@
      }
     },
     {
-     "t": 0.35,
+     "t": 0.28,
      "pose": {
       "root": [
        0,
-       0,
+       -0.06,
        0
       ],
-      "lean": 0,
-      "headPitch": -10,
+      "lean": 8,
+      "headPitch": 10,
       "footL": [
        0,
        0,
@@ -898,26 +1108,74 @@
        0.03
       ],
       "egg": 1,
+      "squash": -0.18,
+      "ribbonLag": -0.5,
       "boss": {
-       "wingL": 42,
-       "wingR": 42,
+       "wingL": -18,
+       "wingR": -18,
        "reach": 0,
-       "tail": 18,
+       "tail": 20,
        "jaw": 0,
        "headRoll": 0,
        "flame": 0
       }
-     }
+     },
+     "ease": "anticipation"
     },
     {
-     "t": 0.65,
+     "t": 0.54,
      "pose": {
       "root": [
        0,
-       0.06,
+       0.11,
        0
       ],
-      "lean": -4,
+      "lean": -8,
+      "headPitch": -14,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0.2,
+      "ribbonLag": 1,
+      "boss": {
+       "wingL": 84,
+       "wingR": 84,
+       "reach": 0,
+       "tail": -18,
+       "jaw": 0.85,
+       "headRoll": 0,
+       "flame": 0
+      }
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 0.76,
+     "pose": {
+      "root": [
+       0,
+       0.02,
+       0
+      ],
+      "lean": 2,
       "headPitch": 0,
       "footL": [
        0,
@@ -940,65 +1198,71 @@
        0.03
       ],
       "egg": 1,
+      "squash": -0.08,
+      "ribbonLag": 0.3,
       "boss": {
-       "wingL": 78,
-       "wingR": 78,
+       "wingL": 56,
+       "wingR": 56,
        "reach": 0,
-       "tail": -12,
-       "jaw": 0.7,
+       "tail": 10,
+       "jaw": 0.35,
        "headRoll": 0,
        "flame": 0
       }
-     }
-    },
-    {
-     "t": 0.82,
-     "pose": {
-      "root": [
-       0,
-       0,
-       0
-      ],
-      "lean": 0,
-      "headPitch": 0,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 60,
-       "wingR": 60,
-       "reach": 0,
-       "tail": 8,
-       "jaw": 0.3,
-       "headRoll": 0,
-       "flame": 0
-      }
-     }
+     },
+     "ease": "smooth"
     },
     {
      "t": 0.94,
      "pose": {
       "root": [
        0,
+       0.09,
+       0
+      ],
+      "lean": -6,
+      "headPitch": -12,
+      "footL": [
        0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0.18,
+      "ribbonLag": 0.95,
+      "boss": {
+       "wingL": 82,
+       "wingR": 82,
+       "reach": 0,
+       "tail": -16,
+       "jaw": 0.8,
+       "headRoll": 0,
+       "flame": 0
+      }
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 1.24,
+     "pose": {
+      "root": [
+       0,
+       -0.03,
        0
       ],
       "lean": 0,
@@ -1024,16 +1288,19 @@
        0.03
       ],
       "egg": 1,
+      "squash": -0.09,
+      "ribbonLag": -0.25,
       "boss": {
-       "wingL": 76,
-       "wingR": 76,
+       "wingL": -8,
+       "wingR": -8,
        "reach": 0,
-       "tail": -10,
-       "jaw": 0.65,
+       "tail": 6,
+       "jaw": 0,
        "headRoll": 0,
        "flame": 0
       }
-     }
+     },
+     "ease": "overshoot"
     },
     {
      "t": 1.55,
@@ -1075,15 +1342,16 @@
        "headRoll": 0,
        "flame": 0
       }
-     }
+     },
+     "ease": "smooth"
     }
    ],
-   "notes": "Visual attack clip with wind-up, strike and recovery. Returns to the base pose. Game combat, projectiles and collision are not implemented by this asset."
+   "notes": "Spyro-tier visual attack clip with squash anticipation, snappy strike, secondary overlap and elastic recovery. Returns cleanly to rest pose."
   },
   {
    "id": "golden_dive",
    "name": "Crowned dive",
-   "duration": 1.3,
+   "duration": 1.35,
    "loop": false,
    "engineState": "golden_dive",
    "keys": [
@@ -1130,98 +1398,14 @@
      }
     },
     {
-     "t": 0.28,
+     "t": 0.2,
      "pose": {
       "root": [
        0,
-       0.17,
-       0
+       -0.07,
+       -0.03
       ],
-      "lean": -8,
-      "headPitch": -12,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": 65,
-       "wingR": 65,
-       "reach": 0,
-       "tail": 20,
-       "jaw": 0,
-       "headRoll": 0,
-       "flame": 0
-      }
-     }
-    },
-    {
-     "t": 0.55,
-     "pose": {
-      "root": [
-       0,
-       0.08,
-       0.18
-      ],
-      "lean": 25,
-      "headPitch": 25,
-      "footL": [
-       0,
-       0,
-       0
-      ],
-      "footR": [
-       0,
-       0,
-       0
-      ],
-      "handL": [
-       -0.04,
-       -0.31,
-       0.03
-      ],
-      "handR": [
-       0.04,
-       -0.31,
-       0.03
-      ],
-      "egg": 1,
-      "boss": {
-       "wingL": -32,
-       "wingR": -32,
-       "reach": 0,
-       "tail": 0,
-       "jaw": 0.3,
-       "headRoll": 0,
-       "flame": 0
-      }
-     }
-    },
-    {
-     "t": 0.82,
-     "pose": {
-      "root": [
-       0,
-       0.02,
-       0.07
-      ],
-      "lean": 8,
+      "lean": 12,
       "headPitch": 0,
       "footL": [
        0,
@@ -1244,19 +1428,204 @@
        0.03
       ],
       "egg": 1,
+      "squash": -0.2,
+      "ribbonLag": -0.5,
       "boss": {
-       "wingL": 34,
-       "wingR": 34,
+       "wingL": -20,
+       "wingR": -20,
        "reach": 0,
-       "tail": -15,
+       "tail": 22,
        "jaw": 0,
        "headRoll": 0,
        "flame": 0
       }
-     }
+     },
+     "ease": "anticipation"
     },
     {
-     "t": 1.3,
+     "t": 0.4,
+     "pose": {
+      "root": [
+       0,
+       0.2,
+       -0.02
+      ],
+      "lean": -12,
+      "headPitch": -16,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0.22,
+      "ribbonLag": 0.85,
+      "boss": {
+       "wingL": 76,
+       "wingR": 76,
+       "reach": 0,
+       "tail": 18,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 0.62,
+     "pose": {
+      "root": [
+       0,
+       0.06,
+       0.2
+      ],
+      "lean": 28,
+      "headPitch": 24,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0.16,
+      "roll": -8,
+      "ribbonLag": 1,
+      "boss": {
+       "wingL": -38,
+       "wingR": -38,
+       "reach": 0,
+       "tail": -22,
+       "jaw": 0.45,
+       "headRoll": 0,
+       "flame": 0
+      }
+     },
+     "ease": "snap"
+    },
+    {
+     "t": 0.84,
+     "pose": {
+      "root": [
+       0,
+       -0.04,
+       0.08
+      ],
+      "lean": 10,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": -0.18,
+      "roll": 4,
+      "ribbonLag": 0.5,
+      "boss": {
+       "wingL": 44,
+       "wingR": 44,
+       "reach": 0,
+       "tail": -18,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     },
+     "ease": "smooth"
+    },
+    {
+     "t": 1.08,
+     "pose": {
+      "root": [
+       0,
+       0,
+       0
+      ],
+      "lean": -3,
+      "headPitch": 0,
+      "footL": [
+       0,
+       0,
+       0
+      ],
+      "footR": [
+       0,
+       0,
+       0
+      ],
+      "handL": [
+       -0.04,
+       -0.31,
+       0.03
+      ],
+      "handR": [
+       0.04,
+       -0.31,
+       0.03
+      ],
+      "egg": 1,
+      "squash": 0.05,
+      "ribbonLag": -0.15,
+      "boss": {
+       "wingL": 8,
+       "wingR": 8,
+       "reach": 0,
+       "tail": 4,
+       "jaw": 0,
+       "headRoll": 0,
+       "flame": 0
+      }
+     },
+     "ease": "overshoot"
+    },
+    {
+     "t": 1.35,
      "pose": {
       "root": [
        0,
@@ -1295,10 +1664,11 @@
        "headRoll": 0,
        "flame": 0
       }
-     }
+     },
+     "ease": "smooth"
     }
    ],
-   "notes": "Visual attack clip with wind-up, strike and recovery. Returns to the base pose. Game combat, projectiles and collision are not implemented by this asset."
+   "notes": "Spyro-tier visual attack clip with squash anticipation, snappy strike, secondary overlap and elastic recovery. Returns cleanly to rest pose."
   }
  ]
 }

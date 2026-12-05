@@ -5,5 +5,68 @@
   "at": "2026-11-14T05:53:49.408Z",
   "label": "Created Ciel from shared template",
   "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "3baff6cd60374dd2",
+  "at": "2026-12-05T17:11:01.049Z",
+  "label": "Batch uplift: upgraded anime_player v2 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "2cb7642ee1e4bd00",
+  "at": "2026-12-05T17:14:12.078Z",
+  "label": "Matched v3 jacket collar material to Ciel identity palette",
+  "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "e95512dee26184ef",
+  "at": "2026-12-05T17:41:44.944Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "af12aeefa12fd882",
+  "at": "2026-12-05T19:42:15.473Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v4",
+  "source": "system"
+ },
+ {
+  "rev": 6,
+  "hash": "b66ed7efa4fc6a89",
+  "at": "2026-12-05T19:59:56.100Z",
+  "label": "Batch uplift: upgraded anime_player v4 -> v5",
+  "source": "system"
+ },
+ {
+  "rev": 7,
+  "hash": "c123fcefaba19468",
+  "at": "2026-12-05T20:18:46.076Z",
+  "label": "Batch uplift: upgraded anime_player v5 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 8,
+  "hash": "c86525efaf575eb7",
+  "at": "2026-12-05T20:26:11.015Z",
+  "label": "Batch uplift: upgraded anime_player v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 9,
+  "hash": "4661c2ef65acc87e",
+  "at": "2026-12-05T20:49:47.910Z",
+  "label": "Batch uplift: upgraded anime_player v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 10,
+  "hash": "5124ebef6c5e3685",
+  "at": "2026-12-05T21:02:52.289Z",
+  "label": "Batch uplift: upgraded anime_player v8 -> v9",
+  "source": "system"
  }
 ]

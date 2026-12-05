@@ -5,5 +5,68 @@
   "at": "2026-11-14T05:53:49.385Z",
   "label": "Created Theo from shared template",
   "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "515d8185a6e88c57",
+  "at": "2026-12-05T17:11:01.098Z",
+  "label": "Batch uplift: upgraded anime_player v2 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "7efad73a2107ef5e",
+  "at": "2026-12-05T17:14:12.046Z",
+  "label": "Matched v3 jacket collar material to Theo identity palette",
+  "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "004424a72ae56f05",
+  "at": "2026-12-05T17:41:44.995Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "4427de43e29548a6",
+  "at": "2026-12-05T19:42:15.524Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v4",
+  "source": "system"
+ },
+ {
+  "rev": 6,
+  "hash": "4b840743e661daad",
+  "at": "2026-12-05T19:59:56.151Z",
+  "label": "Batch uplift: upgraded anime_player v4 -> v5",
+  "source": "system"
+ },
+ {
+  "rev": 7,
+  "hash": "56392c43ed07048c",
+  "at": "2026-12-05T20:18:46.127Z",
+  "label": "Batch uplift: upgraded anime_player v5 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 8,
+  "hash": "5d7a5543f0bccedb",
+  "at": "2026-12-05T20:26:11.064Z",
+  "label": "Batch uplift: upgraded anime_player v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 9,
+  "hash": "20203a43cdc88afa",
+  "at": "2026-12-05T20:49:47.961Z",
+  "label": "Batch uplift: upgraded anime_player v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 10,
+  "hash": "2ae36343d479f901",
+  "at": "2026-12-05T21:02:52.340Z",
+  "label": "Batch uplift: upgraded anime_player v8 -> v9",
+  "source": "system"
  }
 ]

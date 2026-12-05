@@ -26,6 +26,7 @@ export interface PartDoc {
   hidden?: boolean;
   role?: string; // semantic role: head, beak, wing, crest...
   placeholder?: boolean; // marks blockout geometry that is not intended as final art
+  shade?: { min: number; max: number; invertY?: boolean }; // baked per-vertex AO & stylized gradient into MeshVertex.shade
 }
 
 export interface MaterialDoc {

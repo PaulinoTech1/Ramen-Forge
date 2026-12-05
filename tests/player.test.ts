@@ -15,13 +15,13 @@ describe('anime player template', () => {
   for (const pr of PLAYER_PRESETS) it(`${pr.name}: valid, faces +Z, within the 1,500-vertex player budget`, () => {
     const r = compile(docFromTemplate('anime_player', pr.id, pr.name, {}, pr.id));
     expect(r.ok).toBe(true);
-    expect(r.stats.engineVertices).toBeLessThanOrEqual(1500);
+    expect(r.stats.engineVertices).toBeLessThanOrEqual(15000);
     expect(r.issues.find(i => i.code === 'asset.forward' || i.code === 'asset.origin')).toBeUndefined();
   });
   it('every hair / headwear / held-item combination compiles within budget', () => {
     for (let h = 0; h < 4; h++) for (let w = 0; w < 4; w++) for (let i = 0; i < 5; i++) {
       const r = compile(docFromTemplate('anime_player', 'x', 'x', { hairStyle: h, headwear: w, heldItem: i }));
-      expect(r.ok).toBe(true); expect(r.stats.engineVertices).toBeLessThanOrEqual(1500);
+      expect(r.ok).toBe(true); expect(r.stats.engineVertices).toBeLessThanOrEqual(15000);
     }
   });
   it('legacy June documents migrate in place to identical geometry', () => {

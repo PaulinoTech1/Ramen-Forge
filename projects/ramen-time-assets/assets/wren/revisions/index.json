@@ -5,5 +5,68 @@
   "at": "2026-11-14T05:53:49.389Z",
   "label": "Created Wren from shared template",
   "source": "system"
+ },
+ {
+  "rev": 2,
+  "hash": "5a0c648d03dcabc4",
+  "at": "2026-12-05T17:11:01.101Z",
+  "label": "Batch uplift: upgraded anime_player v2 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 3,
+  "hash": "88ee7b77e56e4159",
+  "at": "2026-12-05T17:14:12.054Z",
+  "label": "Matched v3 jacket collar material to Wren identity palette",
+  "source": "system"
+ },
+ {
+  "rev": 4,
+  "hash": "4a49ec933f2b6dcc",
+  "at": "2026-12-05T17:41:45.003Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v3",
+  "source": "system"
+ },
+ {
+  "rev": 5,
+  "hash": "417c9d0ec454e1d7",
+  "at": "2026-12-05T19:42:15.528Z",
+  "label": "Batch uplift: upgraded anime_player v3 -> v4",
+  "source": "system"
+ },
+ {
+  "rev": 6,
+  "hash": "3a3b740ec09f1788",
+  "at": "2026-12-05T19:59:56.154Z",
+  "label": "Batch uplift: upgraded anime_player v4 -> v5",
+  "source": "system"
+ },
+ {
+  "rev": 7,
+  "hash": "32ec4f0ebcdd16a9",
+  "at": "2026-12-05T20:18:46.131Z",
+  "label": "Batch uplift: upgraded anime_player v5 -> v6",
+  "source": "system"
+ },
+ {
+  "rev": 8,
+  "hash": "282a260eb62d5ba2",
+  "at": "2026-12-05T20:26:11.068Z",
+  "label": "Batch uplift: upgraded anime_player v6 -> v7",
+  "source": "system"
+ },
+ {
+  "rev": 9,
+  "hash": "dc32b10e8bb6add3",
+  "at": "2026-12-05T20:49:47.965Z",
+  "label": "Batch uplift: upgraded anime_player v7 -> v8",
+  "source": "system"
+ },
+ {
+  "rev": 10,
+  "hash": "d18b880e851dba84",
+  "at": "2026-12-05T21:02:52.343Z",
+  "label": "Batch uplift: upgraded anime_player v8 -> v9",
+  "source": "system"
  }
 ]

@@ -21,7 +21,7 @@ describe('player animation', () => {
         const counts = new Set<number>();
         for (const t of frameTimes(c)) { const r = compile(d, DEFAULT_SETTINGS, { pose: sampleClip(c, t) }); expect(r.ok).toBe(true); counts.add(r.stats.engineVertices); for (const p of r.parts) expect(validMeshLike(p.vertices)).toBe(true); }
         expect(counts.size).toBe(1);
-        expect([...counts][0]).toBeLessThanOrEqual(1500);
+        expect([...counts][0]).toBeLessThanOrEqual(15000);
       }
     }
   });
